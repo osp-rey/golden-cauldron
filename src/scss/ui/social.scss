@@ -1,0 +1,16 @@
+@use '../base/templates' as *;
+@use '../base/media' as *;
+
+.social {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+.social-item {
+  --border: var(--wild);
+  --background: var(--wild);
+  --color: var(--primary);
+  --border-h: var(--black);
+  --background-h: var(--black);
+  --color-h: white;
+}
