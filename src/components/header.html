@@ -1,8 +1,11 @@
 <header class="header">
   <div class="container">
     <div class="header__wrap">
+      <div class="header__mob-btn" data-burger-toggle>
+        <i class="icon-burger"></i>
+      </div>
       <a href="/" class="header__logo">
-        <img src="@img/logo.jpg" alt="logo">
+        <img src="@img/logo.jpg" alt="logo" />
       </a>
       <nav class="header__nav">
         <ul class="list header__list">
@@ -16,7 +19,7 @@
               <span>Производство</span>
             </a>
           </li>
-          <li>
+          <li data-drop-over-btn="drop-0">
             <a href="#">
               <span>Продукция</span>
               <i class="icon-bottom"></i>
@@ -42,17 +45,74 @@
       <div class="header__contacts">
         <div class="header__contacts-block">
           <a href="tel:+79662600062" class="header__tel">+7 966 260-00-62</a>
-          <a href="mailto: info@zolotoikazan.ru" class="header__mail"> info@zolotoikazan.ru</a>
+          <a href="mailto: info@zolotoikazan.ru" class="header__mail">
+             info@zolotoikazan.ru
+          </a>
         </div>
         <div class="social">
-          <a href="#" target="_blank" rel="nofollow" class="social-item">
+          <a href="#" target="_blank" rel="nofollow" class="social-item _tg">
             <i class="icon-tg"></i>
           </a>
-          <a href="#" target="_blank" rel="nofollow" class="social-item">
+          <a href="#" target="_blank" rel="nofollow" class="social-item _max">
             <i class="icon-max"></i>
           </a>
         </div>
       </div>
+      <a href="tel:+79662600062" class="header__mob-btn">
+        <i class="icon-outline-tel"></i>
+      </a>
     </div>
   </div>
 </header>
+
+<div class="drop-over-overlay"></div>
+<div class="drop-over" data-drop-over="drop-0">
+  <div class="container">
+    <div class="drop-over__grid">
+      <a href="#" class="card-brand-m" style="background-color: #0266a3">
+        <img
+          src="@img/logo-product.svg"
+          alt="logo"
+          class="card-brand-m__logo"
+        />
+        <div class="card-brand-m__circle">
+          <i class="icon-arrow-rotate"></i>
+        </div>
+        <img src="@img/water.png" alt="image" class="card-brand-m__img" />
+      </a>
+      <a href="#" class="card-brand-m" style="background-color: #e1133d">
+        <img
+          src="@img/logo-product-2.svg"
+          alt="logo"
+          class="card-brand-m__logo"
+        />
+        <div class="card-brand-m__circle">
+          <i class="icon-arrow-rotate"></i>
+        </div>
+        <img src="@img/cereals.png" alt="image" class="card-brand-m__img" />
+      </a>
+      <a href="#" class="card-brand-m" style="background-color: #0266a3">
+        <img
+          src="@img/logo-product.svg"
+          alt="logo"
+          class="card-brand-m__logo"
+        />
+        <div class="card-brand-m__circle">
+          <i class="icon-arrow-rotate"></i>
+        </div>
+        <img src="@img/water.png" alt="image" class="card-brand-m__img" />
+      </a>
+      <a href="#" class="card-brand-m" style="background-color: #e1133d">
+        <img
+          src="@img/logo-product-2.svg"
+          alt="logo"
+          class="card-brand-m__logo"
+        />
+        <div class="card-brand-m__circle">
+          <i class="icon-arrow-rotate"></i>
+        </div>
+        <img src="@img/cereals.png" alt="image" class="card-brand-m__img" />
+      </a>
+    </div>
+  </div>
+</div>

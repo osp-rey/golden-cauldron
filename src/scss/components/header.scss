@@ -7,30 +7,59 @@
   top: 0;
   box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.07);
   z-index: 100;
+
+  @include desktop {
+    font-size: 18px;
+  }
+
   &__wrap {
     display: flex;
     justify-content: space-between;
     gap: 30px;
+    @include laptop-min {
+      align-items: center;
+    }
   }
   &__logo {
     display: block;
     width: 100px;
+    @include laptop {
+      width: 70px;
+    }
 
     img {
       display: block;
       width: 100%;
     }
+
   }
   &__nav {
     display: flex;
+    @include laptop-min {
+      position: absolute;
+      left: -9999px;
+      z-index: -9999;
+    }
   }
   &__list {
     display: flex;
     gap: 30px;
     font-weight: 400;
+    @include laptop {
+      gap: 20px;
+    }
 
     li {
       display: flex;
+
+      &._active {
+        a {
+          color: var(--primary);
+          i {
+            transform: rotate(180deg);
+          }
+        }
+      }
     }
     a {
       display: flex;
@@ -39,6 +68,9 @@
 
       transition: color 0.3s ease;
 
+      @include laptop {
+        font-size: 16px;
+      }
       @include hover {
         color: var(--primary);
 
@@ -58,6 +90,21 @@
     display: flex;
     align-items: center;
     gap: 50px;
+    @include desktop {
+      gap: 30px;
+    }
+    @include laptop {
+      gap: 20px;
+    }
+    @include laptop-min {
+      display: none;
+    }
+
+    .social {
+      @include laptop-middle {
+        display: none;
+      }
+    }
   }
   &__contacts-block {
     a {
@@ -70,10 +117,38 @@
   &__tel {
     font-weight: 400;
     font-size: 24px;
+    @include desktop {
+      font-size: 22px;
+    }
+    @include laptop {
+      font-size: 18px;
+    }
   }
   &__mail {
     display: block;
     width: fit-content;
     margin: 0px 0px 0px auto;
+    @include laptop {
+      font-size: 16px;
+    }
+  }
+  &__mob-btn {
+    @include flex-center;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    background-color: var(--wild);
+    color: var(--primary);
+    font-size: 24px;
+    flex-shrink: 0;
+
+    transition: color .3s ease, background-color .3s ease;
+    @include hover {
+      background-color: var(--black);
+      color: white;
+    }
+    @media (min-width: 1026px) {
+      display: none;
+    }
   }
 }

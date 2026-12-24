@@ -1,0 +1,56 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.drop-over-overlay {
+  position: fixed;
+  inset: 0;
+  backdrop-filter: blur(10px);
+  background: rgba(36, 37, 32, 0.5);
+  z-index: 90;
+
+  opacity: 0;
+  visibility: hidden;
+
+  transition:
+    opacity 0.4s ease,
+    visibility 0.4s ease;
+
+  &._active {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+.drop-over {
+  position: fixed;
+  max-height: calc(100svh - 100px);
+  overflow-y: auto;
+  left: 0;
+  right: 0;
+  padding: 50px 0px;
+  z-index: 99;
+  background-color: white;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+
+  transition:
+    opacity 0.4s ease,
+    visibility 0.4s ease,
+    transform 0.4s ease;
+
+  &._open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    @include laptop-middle {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+}

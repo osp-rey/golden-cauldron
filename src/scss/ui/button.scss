@@ -1,0 +1,80 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.btn-s {
+  --border: var(--primary);
+  --background: var(--primary);
+  --color: white;
+  --background-h: var(--primary-h);
+  --border-h: var(--primary-h);
+  --color-h: white;
+
+  --c-color: var(--primary);
+  --c-border: white;
+  --c-background: white;
+  --c-color-h: var(--primary);
+  --c-border-h: white;
+  --c-background-h: white;
+
+  @include flex-between;
+  padding: 12px 60px;
+  min-height: 80px;
+  border-radius: 100px;
+  cursor: pointer;
+  outline: none;
+  border: 1px solid var(--border);
+  background-color: var(--background);
+  gap: 25px;
+
+  color: var(--color);
+  user-select: none;
+  font-weight: 400;
+  font-size: 20px;
+
+  transition:
+    border-color 0.3s ease,
+    background-color 0.3s ease,
+    color 0.3s ease;
+
+  @include hover {
+    background-color: var(--background-h);
+    color: var(--color-h);
+    border-color: var(--border-h);
+
+    .item-circle {
+      background-color: var(--c-background-h);
+      color: var(--c-color-h);
+      border-color: var(--c-border-h);
+      transform: rotate(45deg);
+    }
+  }
+
+  &._outline {
+    --border: var(--black);
+    --background: transparent;
+    --color: var(--black);
+    --background-h: var(--black);
+    --border-h: var(--black);
+    --color-h: white;
+  }
+  &._circle {
+    padding-right: 12px;
+  }
+
+  .item-circle {
+    @include flex-center;
+    width: 56px;
+    height: 56px;
+    border: 1px solid var(--c-border);
+    background-color: var(--c-background);
+    color: var(--c-color);
+    font-size: 14px;
+    border-radius: 50%;
+
+    transition:
+      border-color 0.3s ease,
+      background-color 0.3s ease,
+      color 0.3s ease,
+      transform 0.3s ease;
+  }
+}

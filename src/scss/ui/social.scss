@@ -1,5 +1,5 @@
-@use '../base/templates' as *;
-@use '../base/media' as *;
+@use "../base/templates" as *;
+@use "../base/media" as *;
 
 .social {
   display: flex;
@@ -13,4 +13,36 @@
   --border-h: var(--black);
   --background-h: var(--black);
   --color-h: white;
+
+  &._white {
+    --border: white;
+    --background: white;
+    --color: var(--primary);
+    --border-h: var(--wild);
+    --background-h: var(--wild);
+    --color-h: var(--primary);
+  }
+
+  @include flex-center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background-color: var(--background);
+  color: var(--color);
+  font-size: 20px;
+
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+  @include hover {
+    color: var(--color-h);
+    background-color: var(--background-h);
+    border-color: var(--border-h);
+  }
+  @include laptop-min {
+    width: 50px;
+    height: 50px;
+  }
 }
