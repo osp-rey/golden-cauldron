@@ -17,10 +17,20 @@
 @use "./ui/card-brand";
 @use "./ui/drop-over";
 @use "./ui/slider";
+@use "./ui/sect";
+@use "./ui/video-player";
+@use "./ui/cursor";
+@use "./ui/card-new";
 
 @use "./components/header";
 @use "./components/burger";
 
 @use "./components/s-hero";
+@use "./components/s-about";
+@use "./components/s-production";
+@use "./components/s-brands";
+@use "./components/s-shop";
+@use "./components/s-news";
+@use "./components/s-contacts";
 
 @use "./components/footer";

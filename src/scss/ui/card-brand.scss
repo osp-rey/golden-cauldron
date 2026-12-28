@@ -79,3 +79,60 @@
     }
   }
 }
+
+.card-brand {
+  --transform-y-h: -310px;
+  position: relative;
+  display: block;
+  z-index: 1;
+  border-radius: var(--radius);
+  overflow: hidden;
+  aspect-ratio: 1/1;
+
+  @include hover {
+    .card-brand__body {
+      transform: translateY(var(--transform-y-h));
+    }
+  }
+  @include laptop {
+    --transform-y-h: -205px;
+  }
+  @include tablet {
+    --transform-y-h: -175px;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+
+    transition: transform 0.3s ease;
+  }
+  &__logo {
+    display: block;
+    margin: 0 auto;
+    width: 250px;
+    height: 205px;
+    object-fit: contain;
+    object-position: center;
+
+    @include laptop {
+      width: 165px;
+      height: 135px;
+    }
+    @include tablet {
+      width: 120px;
+      height: 100px;
+    }
+  }
+  &__img {
+    display: block;
+    margin-top: 60px;
+    max-width: none;
+    width: 130%;
+    @include laptop {
+      margin-top: 30px;
+    }
+  }
+}

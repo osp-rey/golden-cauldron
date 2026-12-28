@@ -1,0 +1,23 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-contacts {
+  &__wrap {
+    display: flex;
+    gap: 10px;
+  }
+  &__col {
+  }
+  &__item {
+    .item-val {
+    }
+    .item-text {
+    }
+  }
+  &__map {
+    flex: 1;
+    border-radius: var(--wood);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+}

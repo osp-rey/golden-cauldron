@@ -1,0 +1,85 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-production {
+  &__wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    @include tablet {
+      gap: 10px;
+    }
+    @include tablet-min {
+      gap: 5px;
+    }
+  }
+  &__video {
+    width: 46%;
+    @include desktop {
+      width: 40%;
+    }
+    @include laptop-middle {
+      width: 100%;
+      aspect-ratio: 1/0.61;
+    }
+  }
+  &__item {
+    @include flex-center;
+    flex-direction: column;
+    border-radius: var(--radius);
+    flex: 1;
+    color: white;
+    background-color: var(--primary);
+    text-align: center;
+    min-height: 450px;
+    padding: 25px;
+
+    @include tablet {
+      min-height: 350px;
+    }
+    @include tablet-min {
+      align-items: start;
+      text-align: start;
+      min-height: 190px;
+    }
+
+    .item-val {
+      font-family: "DelaGothicOne", sans-serif;
+      font-weight: 400;
+      font-size: 46px;
+      text-transform: uppercase;
+
+      @include desktop {
+        font-size: 42px;
+      }
+      @include laptop {
+        font-size: 36px;
+      }
+      @include laptop-middle {
+        font-size: 32px;
+      }
+      @include laptop-min {
+        font-size: 26px;
+      }
+      @include tablet {
+        font-size: 24px;
+      }
+    }
+    .item-text {
+      margin-top: 10px;
+    }
+  }
+  &__img {
+    width: 28%;
+    border-radius: var(--radius);
+    display: block;
+    object-fit: cover;
+    @include laptop-middle {
+      width: 45%;
+    }
+    @include tablet-min {
+      width: 100%;
+      aspect-ratio: 1/1;
+    }
+  }
+}

@@ -1,0 +1,98 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.video-player {
+  @include flex-center;
+  position: relative;
+  border-radius: var(--radius);
+  width: 100%;
+  overflow: hidden;
+  z-index: 1;
+  cursor: pointer;
+
+  &._play {
+    .video-player-img {
+      opacity: 0;
+      visibility: hidden;
+    }
+    .video-player-media {
+      opacity: 1;
+      visibility: visible;
+    }
+    .video-player-btn {
+      opacity: 0;
+      visibility: hidden;
+    }
+  }
+}
+.video-player-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  pointer-events: none;
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease;
+  z-index: -1;
+}
+.video-player-media {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+
+  opacity: 0;
+  visibility: hidden;
+  z-index: -1;
+
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease;
+}
+.video-player-btn {
+  --border: var(--black);
+  --background: white;
+  --color: var(--primary);
+  --border-h: var(--black);
+  --background-h: var(--black);
+  --color-h: white;
+
+  @include flex-center;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: var(--background);
+  border: 1px solid var(--border);
+  color: var(--color);
+
+  font-size: 25px;
+
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease,
+    background-color 0.3s ease,
+    opacity 0.3s ease,
+    visibility 0.3s ease;
+  @include hover {
+    color: var(--color-h);
+    background-color: var(--background-h);
+    border-color: var(--border-h);
+  }
+
+  @include tablet {
+    width: 60px;
+    height: 60px;
+    font-size: 20px;
+  }
+
+  i {
+    transform: translateX(2px);
+  }
+}

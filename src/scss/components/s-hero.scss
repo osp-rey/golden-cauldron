@@ -3,15 +3,25 @@
 
 .s-hero {
   padding: 60px 0px;
-  background-color: var(--wild);
+  background-color: var(--wood);
+  @include laptop-middle {
+    padding: 50px 0px;
+  }
 
   &__title {
   }
   &__slider {
     margin-top: 60px;
+    @include laptop {
+      margin-top: 40px;
+    }
+    @include laptop-min {
+      margin-top: 30px;
+    }
   }
   &__slide {
     display: flex !important;
+    flex-wrap: wrap;
     box-sizing: border-box;
     gap: 60px;
     opacity: 0;
@@ -20,6 +30,13 @@
 
     &.swiper-slide-active {
       opacity: 1;
+    }
+
+    @include desktop {
+      gap: 40px;
+    }
+    @include laptop {
+      gap: 30px;
     }
   }
   &__info {
@@ -32,14 +49,28 @@
     display: flex;
     flex-wrap: wrap;
     gap: 25px;
+
+    @include laptop-min {
+      margin-top: 20px;
+      gap: 15px;
+    }
   }
   &__img {
     display: block;
     width: 49.5%;
     border-radius: 30px;
+    object-fit: cover;
+    @include laptop-min {
+      border-radius: 20px;
+      width: 100%;
+    }
   }
   &__slider-nav {
     position: relative;
+    margin-top: 40px;
+    @include laptop-middle {
+      margin-top: 30px;
+    }
   }
   &__slider-toggle {
     display: flex;
@@ -49,6 +80,10 @@
     left: 0;
     transform: translateY(calc(-100% - 40px));
     z-index: 10;
+
+    @include laptop-min {
+      display: none !important;
+    }
 
     li {
       display: flex;

@@ -46,7 +46,6 @@ export default function dropOver() {
         timeout = setTimeout(() => {
           const drop = document.querySelector(`[data-drop-over="${id}"]`);
           if (!drop || drop.contains(e.relatedTarget)) return;
-          console.log("close");
 
           drop.classList.remove("_open");
           btn.classList.remove("_active");

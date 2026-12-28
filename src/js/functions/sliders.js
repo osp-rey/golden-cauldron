@@ -3,17 +3,58 @@ export default function sliders() {
 
   if (heroSlider) {
     const sliderToggleWrap = document.querySelector(".s-hero__slider-toggle");
-    const sliderToggles = sliderToggleWrap.querySelectorAll("li");
+    const sliderToggles = Array.from(sliderToggleWrap.querySelectorAll("li"));
     const sliderInfos = document.querySelectorAll(".s-hero__info");
+    let activeSlide = 0;
+    const paginationItems = Array.from(
+      document.querySelectorAll(".s-hero .slider-pagination-item"),
+    );
+
+    let timeout;
 
     const swiper = new Swiper(heroSlider, {
       speed: 900,
+      // loop: true,
+      on: {
+        init: (swiper) => {
+          const { activeIndex } = swiper;
+          activeSlide = activeIndex;
+          const paginationItem = paginationItems[activeSlide];
+          paginationItem.classList.add("_progress");
+          slidePaginationProgress(swiper);
+        },
+        slideChange: (swiper) => {
+          const { activeIndex } = swiper;
+          activeSlide = activeIndex;
+          const paginationItem = paginationItems[activeSlide];
+          sliderToggles.forEach((s) => s.classList.remove("_active"));
+          sliderToggles[activeIndex].classList.add("_active");
+
+          paginationItem.classList.add("_progress");
+
+          paginationItems.forEach((item, index) => {
+            if (index > activeIndex) {
+              item.classList.remove("_progress");
+              item.classList.add("_off-progress-transition");
+            } else if (index < activeIndex) {
+              item.classList.add("_progress");
+              item.classList.add("_off-progress-transition");
+            } else {
+              item.classList.add("_off-progress");
+              setTimeout(() => {
+                item.classList.remove("_off-progress");
+              }, 10);
+            }
+
+            setTimeout(() => {
+              item.classList.remove("_off-progress-transition");
+            }, 10);
+          });
+
+          slidePaginationProgress(swiper);
+        },
+      },
     });
-
-    setInterval(() => {
-      
-    }, 3000)
-
 
     function updateOffsetInfoSlider() {
       sliderInfos.forEach((info) => {
@@ -21,16 +62,95 @@ export default function sliders() {
       });
     }
 
-    window.visualViewport.addEventListener("resize", updateOffsetInfoSlider);
-    window.visualViewport.addEventListener("scroll", updateOffsetInfoSlider);
+    function slidePaginationProgress(swiper) {
+      if (activeSlide + 1 === swiper.slides.length) {
+        clearTimeout(timeout);
+        timeout = setTimeout(() => {
+          paginationItems.forEach((p) => {
+            p.classList.remove("_progress");
+            p.classList.add("_off-progress");
+          });
+
+          setTimeout(() => {
+            swiper.slideTo(0);
+            paginationItems.forEach((p) => {
+              p.classList.remove("_off-progress");
+            });
+          }, 10);
+        }, 5500);
+      } else {
+        clearTimeout(timeout);
+        timeout = setTimeout(() => {
+          swiper.slideNext();
+        }, 5500);
+      }
+    }
+
+    if (window.matchMedia("(min-width: 1026px)").matches) {
+      window.visualViewport.addEventListener("resize", updateOffsetInfoSlider);
+      window.visualViewport.addEventListener("scroll", updateOffsetInfoSlider);
+      updateOffsetInfoSlider();
+    }
 
     sliderToggles.forEach((toggle, index) => {
       toggle.addEventListener("click", () => {
+        clearTimeout(timeout);
         swiper.slideTo(index);
-
-        sliderToggles.forEach((s) => s.classList.remove("_active"));
-        toggle.classList.add("_active");
       });
+    });
+  }
+
+  const brandsSlider = document.querySelector(".s-brands__slider");
+
+  if (brandsSlider) {
+    const swiper = new Swiper(brandsSlider, {
+      speed: 900,
+      spaceBetween: 5,
+      slidesPerView: "auto",
+      scrollbar: {
+        el: ".s-brands .slider-scrollbar",
+        draggable: true,
+      },
+      autoplay: {
+        delay: 6000,
+      },
+      breakpoints: {
+        1026: {
+          spaceBetween: 20,
+          slidesPerView: 3,
+        },
+        768: {
+          spaceBetween: 10,
+          slidesPerView: "auto",
+        },
+      },
+    });
+  }
+
+  const newsSlider = document.querySelector(".s-news__slider");
+
+  if (newsSlider) {
+    const swiper = new Swiper(newsSlider, {
+      speed: 900,
+      slidesPerView: "auto",
+      spaceBetween: 5,
+      autoplay: {
+        delay: 5500
+      },
+      scrollbar: {
+        el: ".s-news .slider-scrollbar",
+        draggable: true,
+      },
+      breakpoints: {
+        1026: {
+          slidesPerView: "auto",
+          spaceBetween: 20,
+        },
+        768: {
+          slidesPerView: "auto",
+          spaceBetween: 10,
+        },
+      },
     });
   }
 }

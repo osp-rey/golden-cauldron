@@ -1,0 +1,7 @@
+._swipe-cursor {
+  cursor: url("@img/swipe-cursor.svg"), default;
+
+  * {
+    cursor: url("@img/swipe-cursor.svg"), default !important;
+  }
+}

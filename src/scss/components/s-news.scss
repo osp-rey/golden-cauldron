@@ -1,0 +1,35 @@
+@use '../base/templates' as *;
+@use '../base/media' as *;
+
+.s-news {
+  overflow: hidden;
+  &__slider {
+    overflow: visible !important;
+    padding-bottom: 20px;
+
+    .swiper-slide {
+      box-sizing: border-box;
+      width: 450px !important;
+      max-width: 100%;
+      height: auto !important;
+
+      @include laptop-min {
+        width: 380px !important;
+      }
+      @include tablet {
+        width: 340px !important;
+      }
+
+      &:nth-child(odd) {
+        .card-new {
+          background-color: var(--black);
+          color: white;
+        }
+      }
+
+      .card-new {
+        height: 100%;
+      }
+    }
+  }
+}

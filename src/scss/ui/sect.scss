@@ -1,0 +1,140 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.sect-body {
+  --background: var(--wood);
+
+  border-radius: var(--radius);
+  background-color: var(--background);
+  padding: 80px 30px;
+  @include laptop {
+    padding: 60px 25px;
+  }
+  @include laptop-min {
+    padding: 50px 25px;
+  }
+
+  &__container {
+    width: 1440px;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+}
+
+.sect-m {
+  margin: 100px 0px;
+  @include laptop {
+    margin: 80px 0px;
+  }
+  @include laptop-min {
+    margin: 65px 0px;
+  }
+  @include tablet {
+    margin: 50px 0px;
+  }
+}
+.sect-p {
+  padding: 100px 0px;
+  @include laptop {
+    padding: 80px 0px;
+  }
+  @include laptop-min {
+    padding: 65px 0px;
+  }
+  @include tablet {
+    padding: 50px 0px;
+  }
+
+  &._wood {
+    background-color: var(--wood);
+
+    & + .sect-p._wood {
+      padding-top: 0 !important;
+    }
+  }
+}
+
+.sect-head {
+  margin-bottom: 60px;
+  @include laptop {
+    margin-bottom: 45px;
+  }
+  @include laptop-middle {
+    margin-bottom: 30px;
+  }
+
+  &._swipe {
+    @include laptop-min {
+      position: relative;
+      padding-right: 45px;
+
+      &::after {
+        position: absolute;
+        content: "";
+        top: 0;
+        right: 0;
+        width: 32px;
+        height: 44px;
+        background: url("@img/icon-swipe.svg") center / contain no-repeat;
+      }
+    }
+  }
+
+  &__wrap {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+    row-gap: 30px;
+
+    @include laptop {
+      gap: 30px;
+      row-gap: 20px;
+    }
+    @include laptop-min {
+      grid-template-columns: 1fr;
+    }
+
+    &._center {
+      align-items: center;
+    }
+  }
+  &__col {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    @include laptop-min {
+      gap: 20px;
+    }
+
+    .btn-s {
+      margin-top: auto;
+    }
+  }
+  &__text {
+    font-weight: 400;
+    font-size: 26px;
+    @include laptop {
+      font-size: 24px;
+    }
+    @include laptop-middle {
+      font-size: 22px;
+    }
+    @include laptop-min {
+      font-size: 20px;
+    }
+  }
+}
+
+.text-big {
+  font-weight: 400;
+  font-size: 26px;
+  @include laptop {
+    font-size: 24px;
+  }
+  @include laptop-middle {
+    font-size: 22px;
+  }
+  @include laptop-min {
+    font-size: 20px;
+  }
+}

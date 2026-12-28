@@ -1,0 +1,42 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.card-new {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius);
+  background-color: var(--grain);
+  padding: 40px;
+
+  transition: transform 0.3s ease;
+
+  @include laptop-min {
+    padding: 30px;
+  }
+  @include tablet {
+    padding: 25px;
+  }
+  @include hover {
+    transform: scale(1.05);
+  }
+
+  &__title {
+    font-weight: 400;
+    font-size: 22px;
+    font-family: "DelaGothicOne", sans-serif;
+    margin-bottom: 10px;
+    @include laptop-min {
+      font-size: 20px;
+    }
+    @include tablet {
+      font-size: 18px;
+    }
+  }
+  &__date {
+    margin-top: auto;
+    font-size: 16px;
+    @include tablet {
+      font-size: 14px;
+    }
+  }
+}
