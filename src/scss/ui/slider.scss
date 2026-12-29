@@ -66,6 +66,12 @@
     margin-top: 20px;
   }
 
+  &._lap-middle {
+    @media (min-width: 1200px) {
+      display: none;
+    }
+  }
+
   .swiper-scrollbar-drag {
     cursor: pointer;
     background-color: var(--color);

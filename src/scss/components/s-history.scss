@@ -1,0 +1,127 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-history {
+  overflow: hidden;
+  &__slider {
+    overflow: visible !important;
+
+    @media (min-width: 1200px) {
+      .swiper-wrapper {
+        gap: 10px;
+      }
+    }
+  }
+  &__slide {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+    border-radius: var(--radius);
+    padding: 30px;
+    background-color: var(--wood);
+    height: auto !important;
+    min-height: 500px;
+    cursor: pointer;
+
+    @include laptop-middle {
+      width: 680px !important;
+      max-width: 100%;
+      min-height: 450px;
+    }
+    @include laptop-min {
+      min-height: 400px;
+    }
+    @include tablet {
+      width: 380px !important;
+      padding: 25px;
+    }
+
+    @media (min-width: 1200px) {
+      overflow: hidden;
+      flex: 0 0 8.5%;
+      transition:
+        flex 0.4s ease,
+        background-color 0.3s ease,
+        color 0.3s ease;
+
+      &._active {
+        flex: 1;
+        background-color: var(--primary);
+        color: white;
+
+        .item-year-show {
+          opacity: 0;
+          visibility: hidden;
+        }
+      }
+      &._open {
+        .item-year,
+        .item-body {
+          display: block;
+        }
+      }
+      &._show {
+        .item-year,
+        .item-body {
+          opacity: 1;
+        }
+      }
+    }
+
+    .item-year-show {
+      @include flex-center;
+      inset: 0;
+      position: absolute;
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      font-weight: 700;
+      font-size: 60px;
+
+      transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease;
+
+      @include laptop {
+        font-size: 50px;
+      }
+      @include laptop-middle {
+        display: none;
+      }
+    }
+    .item-year {
+      font-weight: 700;
+      font-size: 40px;
+      margin-bottom: 30px;
+      @include laptop-min {
+        font-size: 34px;
+      }
+      @include tablet {
+        font-size: 28px;
+      }
+      @media (min-width: 1200px) {
+        display: none;
+        opacity: 0;
+        transition: opacity 0.4s ease;
+      }
+    }
+    .item-body {
+      @media (min-width: 1200px) {
+        display: none;
+        opacity: 0;
+        transition: opacity 0.4s ease;
+      }
+    }
+    .item-title {
+      font-family: "DelaGothicOne", sans-serif;
+      font-weight: 400;
+      font-size: 22px;
+      @include laptop-min {
+        font-size: 20px;
+      }
+    }
+    .item-text {
+      margin-top: 20px;
+    }
+  }
+}

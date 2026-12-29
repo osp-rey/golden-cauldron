@@ -25,6 +25,7 @@
 @use "./ui/form";
 @use "./ui/anchors-nav";
 @use "./ui/card-product";
+@use "./ui/text";
 
 @use "./components/header";
 @use "./components/burger";
@@ -46,5 +47,8 @@
 @use "./components/s-cooperation";
 @use "./components/s-products";
 @use "./components/s-faq";
+@use "./components/s-bann";
+@use "./components/s-history";
+@use "./components/s-team";
 
 @use "./components/footer";

@@ -56,6 +56,13 @@
     padding: 50px 0px;
   }
 
+  &:first-child {
+    padding-top: 30px !important;
+    @include tablet {
+      padding-top: 20px !important;
+    }
+  }
+
   &._wood {
     background-color: var(--wood);
 
@@ -139,19 +146,5 @@
     @include laptop-min {
       font-size: 20px;
     }
-  }
-}
-
-.text-big {
-  font-weight: 400;
-  font-size: 26px;
-  @include laptop {
-    font-size: 24px;
-  }
-  @include laptop-middle {
-    font-size: 22px;
-  }
-  @include laptop-min {
-    font-size: 20px;
   }
 }

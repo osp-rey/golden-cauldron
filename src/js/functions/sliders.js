@@ -161,7 +161,7 @@ export default function sliders() {
       spaceBetween: 5,
       slidesPerView: "auto",
       autoplay: {
-        delay: 6000
+        delay: 6000,
       },
       scrollbar: {
         el: ".s-partners .slider-scrollbar",
@@ -176,6 +176,20 @@ export default function sliders() {
           spaceBetween: 10,
           slidesPerView: "auto",
         },
+      },
+    });
+  }
+
+  const historySlider = document.querySelector(".s-history__slider");
+
+  if (historySlider && window.matchMedia("(max-width: 1199px)").matches) {
+    const swiper = new Swiper(historySlider, {
+      speed: 900,
+      slidesPerView: "auto",
+      spaceBetween: 10,
+      scrollbar: {
+        el: ".s-history .slider-scrollbar",
+        draggable: true,
       },
     });
   }
