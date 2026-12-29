@@ -109,6 +109,12 @@
       align-items: center;
     }
   }
+  &__content {
+    margin-top: 30px;
+    @include laptop-min {
+      margin-top: 20px;
+    }
+  }
   &__col {
     display: flex;
     flex-direction: column;

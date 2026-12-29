@@ -1,0 +1,61 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.card-product {
+  &__img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+    object-position: center;
+  }
+  &__title {
+    margin-top: 30px;
+    font-weight: 400;
+    font-size: 28px;
+    @include laptop {
+      font-size: 24px;
+    }
+    @include laptop-min {
+      font-size: 20px;
+    }
+    @include tablet {
+      font-size: 18px;
+      margin-top: 20px;
+    }
+  }
+  &__nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 20px;
+    @include tablet {
+      margin-top: 15px;
+    }
+  }
+  &__nav-btn {
+    padding: 10px 15px;
+    background-color: var(--wood);
+    border-radius: 10px;
+
+    cursor: pointer;
+    user-select: none;
+
+    transition: background-color .3s ease;
+    @include hover {
+      background-color: var(--grain);
+    }
+    @include tablet {
+      padding: 8px 12px;
+      border-radius: 8px;
+    }
+    @include tablet-min {
+      padding: 6px 10px;
+    }
+
+    &._active {
+      pointer-events: none;
+      background-color: var(--grain);
+    }
+  }
+}

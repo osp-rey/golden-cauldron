@@ -1,0 +1,46 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-partners {
+  overflow: hidden;
+  &__slider {
+    overflow: visible !important;
+  }
+  &__slide {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 25px;
+    border-radius: 20px;
+    background-color: var(--grain);
+    height: auto !important;
+    width: 300px !important;
+    max-width: 100%;
+
+    @include tablet {
+      width: 220px !important;
+      padding: 20px;
+    }
+
+    img {
+      width: 200px;
+      height: 80px;
+      object-fit: contain;
+      object-position: center;
+
+      @include tablet {
+        width: 120px;
+        height: 70px;
+      }
+    }
+
+    &:nth-child(odd) {
+      background-color: var(--black);
+    }
+
+    @include laptop-min {
+      border-radius: 16px;
+    }
+  }
+}

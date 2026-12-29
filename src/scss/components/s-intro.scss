@@ -1,0 +1,133 @@
+@use '../base/templates' as *;
+@use '../base/media' as *;
+
+.s-intro {
+  position: relative;
+  min-height: 700px;
+  padding: 100px 0px;
+  z-index: 1;
+  @include laptop-middle {
+    padding: 80px 0px;
+    min-height: 600px;
+  }
+  @include laptop-min {
+    padding: 60px 0px;
+    overflow: hidden;
+  }
+  @include tablet {
+    padding: 50px 0px;
+    min-height: auto;
+  }
+
+  &__circle {
+    position: absolute;
+    width: 870px;
+    height: 300px;
+    z-index: -2;
+    filter: blur(100px);
+    border-radius: 100%;
+    @include laptop {
+      width: 455px;
+      height: 160px;
+    }
+
+    &._left {
+      left: 0;
+      bottom: -45px;
+      transform: translateX(-65%) rotate(-55deg);
+      @include laptop {
+        transform: translateX(-45%) rotate(-55deg);
+        bottom: 85px;
+      }
+      @include laptop-min {
+        display: none;
+      }
+    }
+    &._right {
+      transform: rotate(-55deg);
+      right: 0;
+      bottom: 110px;
+
+      @include laptop {
+        bottom: 140px;
+      }
+    }
+  }
+  &__decor {
+    position: absolute;
+    pointer-events: none;
+    bottom: 40px;
+    left: -100px;
+    z-index: -1;
+    max-width: 245px;
+
+    @media (max-width: 1879px) {
+      bottom: -80px;
+      left: -60px;
+      max-width: 190px;
+    }
+    @include desktop {
+      bottom: -40px;
+    }
+    @include laptop-min {
+      max-width: 155px;
+    }
+    @include tablet {
+      display: none;
+    }
+  }
+  &__wrap {
+    display: flex;
+    gap: 50px;
+    @include laptop-min {
+      gap: 30px;
+    }
+    @include tablet-min {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+  &__main {
+    flex: 0 1 950px;
+    @include tablet-min {
+      flex: auto;
+      width: 100%;
+    }
+  }
+  &__title {
+  }
+  &__content {
+    max-width: 700px;
+    margin-top: 60px;
+    @include laptop {
+      margin-top: 40px;
+    }
+    @include laptop-min {
+      margin-top: 30px;
+    }
+  }
+  &__gallery {
+    position: relative;
+    width: 490px;
+    @include tablet-min {
+      width: 280px;
+    }
+  }
+  &__img {
+    position: absolute;
+    top: -60px;
+    left: 0;
+    width: 100%;
+
+    @include laptop {
+      top: -35px;
+    }
+    @include laptop-min {
+      top: 0;
+    }
+    @include tablet {
+      position: static;
+      width: 100%;
+    }
+  }
+}

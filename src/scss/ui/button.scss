@@ -38,7 +38,6 @@
     color 0.3s ease;
 
   @include tablet {
-    gap: 15px;
   }
   @include hover {
     background-color: var(--background-h);
@@ -62,7 +61,8 @@
   }
   @include tablet {
     min-height: 58px;
-    padding: 6px 30px;
+    padding: 6px 25px;
+    gap: 12px;
   }
 
   &._outline {

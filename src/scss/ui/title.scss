@@ -24,3 +24,45 @@
     font-size: 24px;
   }
 }
+
+.t-title {
+  font-weight: 400;
+  font-size: 32px;
+  text-transform: uppercase;
+  margin: 0;
+  font-family: "DelaGothicOne", sans-serif;
+
+  @include laptop {
+    font-size: 28px;
+  }
+  @include laptop-min {
+    font-size: 24px;
+  }
+  @include tablet {
+    font-size: 22px;
+  }
+}
+
+.m-title {
+  font-weight: 400;
+  font-size: 80px;
+  text-transform: uppercase;
+  margin: 0;
+  font-family: "DelaGothicOne", sans-serif;
+
+  @include desktop {
+    font-size: 56px;
+  }
+  @include laptop {
+    font-size: 48px;
+  }
+  @include laptop-middle {
+    font-size: 42px;
+  }
+  @include laptop-min {
+    font-size: 36px;
+  }
+  @include tablet {
+    font-size: 32px;
+  }
+}

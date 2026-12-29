@@ -135,7 +135,7 @@ export default function sliders() {
       slidesPerView: "auto",
       spaceBetween: 5,
       autoplay: {
-        delay: 5500
+        delay: 5500,
       },
       scrollbar: {
         el: ".s-news .slider-scrollbar",
@@ -149,6 +149,32 @@ export default function sliders() {
         768: {
           slidesPerView: "auto",
           spaceBetween: 10,
+        },
+      },
+    });
+  }
+
+  const partnersSlider = document.querySelector(".s-partners__slider");
+  if (partnersSlider) {
+    const swiper = new Swiper(partnersSlider, {
+      speed: 900,
+      spaceBetween: 5,
+      slidesPerView: "auto",
+      autoplay: {
+        delay: 6000
+      },
+      scrollbar: {
+        el: ".s-partners .slider-scrollbar",
+        draggable: true,
+      },
+      breakpoints: {
+        1026: {
+          spaceBetween: 20,
+          slidesPerView: "auto",
+        },
+        768: {
+          spaceBetween: 10,
+          slidesPerView: "auto",
         },
       },
     });

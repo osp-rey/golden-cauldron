@@ -23,9 +23,12 @@
 @use "./ui/card-new";
 @use "./ui/breadcrumbs";
 @use "./ui/form";
+@use "./ui/anchors-nav";
+@use "./ui/card-product";
 
 @use "./components/header";
 @use "./components/burger";
+@use "./components/modal";
 
 @use "./components/s-hero";
 @use "./components/s-about";
@@ -36,5 +39,12 @@
 @use "./components/s-contacts";
 @use "./components/s-archive-brand";
 @use "./components/s-connect";
+@use "./components/s-intro";
+@use "./components/s-content";
+@use "./components/s-process";
+@use "./components/s-partners";
+@use "./components/s-cooperation";
+@use "./components/s-products";
+@use "./components/s-faq";
 
 @use "./components/footer";

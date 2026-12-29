@@ -1,0 +1,77 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-faq {
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    @include tablet {
+      gap: 5px;
+    }
+  }
+  &__spoller {
+    border-radius: var(--radius);
+    border: 1px solid var(--black);
+
+    transition: background-color 0.3s ease;
+
+    &._active {
+      background-color: var(--wood);
+      .spoller-btn {
+        .item-circle {
+          transform: rotate(45deg);
+        }
+      }
+    }
+  }
+  &__spoller-btn {
+    @include flex-between;
+    gap: 40px;
+    user-select: none;
+    cursor: pointer;
+
+    padding: 30px 40px;
+    font-weight: 400;
+    font-size: 24px;
+
+    @include laptop-min {
+      padding: 20px 30px;
+      font-size: 20px;
+      gap: 20px;
+    }
+    @include tablet {
+      gap: 15px;
+      padding: 15px 25px;
+      font-size: 18px;
+    }
+
+    .item-circle {
+      @include flex-center;
+      flex-shrink: 0;
+      width: 56px;
+      height: 56px;
+      background-color: var(--primary);
+      border-radius: 50%;
+      font-size: 30px;
+      background-color: var(--primary);
+      color: white;
+      transition: transform 0.3s ease;
+
+      @include laptop-min {
+        width: 46px;
+        height: 46px;
+        font-size: 20px;
+      }
+    }
+  }
+  &__content {
+    padding: 0px 40px 30px 40px;
+    @include laptop-min {
+      padding: 0px 30px 20px 30px;
+    }
+    @include tablet {
+      padding: 0px 20px 15px 20px;
+    }
+  }
+}
