@@ -5,13 +5,71 @@
   &__wrap {
     display: flex;
     gap: 10px;
+    @include laptop {
+      flex-wrap: wrap;
+    }
+    @include tablet-min {
+      gap: 5px;
+    }
   }
   &__col {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    width: 385px;
+    @include laptop {
+      grid-template-columns: repeat(2, 1fr);
+      width: 100%;
+    }
+    @include tablet {
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @include tablet-min {
+      gap: 5px;
+    }
   }
   &__item {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 230px;
+    padding: 40px;
+    border-radius: var(--radius);
+    background-color: var(--grain);
+    @include laptop {
+      min-height: auto;
+    }
+    @include tablet {
+      padding: 25px;
+    }
+
+    &._fill {
+      background-color: var(--black);
+      color: white;
+    }
+
     .item-val {
+      display: block;
+      width: fit-content;
+      font-family: "DelaGothicOne", sans-serif;
+      font-weight: 400;
+      font-size: 22px;
+      @include tablet {
+        font-size: 20px;
+      }
+    }
+    a.item-val {
+      transition: color 0.3s ease;
+      @include hover {
+        color: var(--primary);
+      }
     }
     .item-text {
+      margin-top: 30px;
+      @include tablet {
+        margin-top: 20px;
+      }
     }
   }
   &__map {
@@ -19,5 +77,9 @@
     border-radius: var(--wood);
     border-radius: var(--radius);
     overflow: hidden;
+
+    @include laptop {
+      min-height: 450px;
+    }
   }
 }
