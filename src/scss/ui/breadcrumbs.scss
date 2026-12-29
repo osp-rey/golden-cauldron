@@ -1,0 +1,29 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.breadcrumbs {
+  font-size: 14px;
+  margin-bottom: 15px;
+  
+  .aioseo-breadcrumbs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .aioseo-breadcrumb {
+  }
+  .aioseo-breadcrumb-separator {
+  }
+
+  a {
+    transition: color .3s ease;
+    @include hover {
+      color: var(--primary);
+    }
+  }
+
+  & + .sect-p._wood {
+    padding-top: 0 !important;
+  }
+}

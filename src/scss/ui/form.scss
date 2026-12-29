@@ -1,0 +1,126 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.form-control {
+  width: 100%;
+}
+.input {
+  --background: white;
+  --border: white;
+  --color: var(--black);
+  --background-h: white;
+  --border-h: var(--black);
+  --color-h: var(--black);
+
+  background-color: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  outline: none;
+  padding: 20px 30px;
+  width: 100%;
+
+  color: var(--color);
+  font-weight: 200;
+  font-size: 18px;
+
+  transition:
+    color 0.3s ease,
+    background-color 0.3s ease,
+    border-color 0.3s ease;
+
+  @include hover {
+    background-color: var(--background-h);
+    border-color: var(--border-h);
+    color: var(--color-h);
+  }
+  @include laptop-min {
+    font-size: 16px;
+    padding: 18px 26px;
+  }
+  &:focus {
+    background-color: var(--background-h);
+    border-color: var(--border-h);
+    color: var(--color-h);
+  }
+  &::placeholder {
+    color: inherit;
+    opacity: 0.7;
+  }
+
+  &.wpcf7-not-valid {
+    --border: var(--error-color);
+    --color: var(--error-color);
+    --border-h: var(--error-color);
+    --color-h: var(--error-color);
+  }
+}
+
+.check-wrap {
+  position: relative;
+
+  .wpcf7-not-valid {
+    .wpcf7-list-item-label {
+      --color: var(--error-color);
+      &::before {
+        --border: var(--error-color);
+      }
+    }
+  }
+
+  input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    top: 0;
+    left: 0;
+    z-index: -1;
+
+    &:checked + .wpcf7-list-item-label {
+      &::before {
+        background: var(--url) center / 14px auto no-repeat;
+        background-color: var(--background);
+      }
+    }
+  }
+  .wpcf7-list-item {
+    margin: 0;
+  }
+  .wpcf7-list-item-label {
+    --color: var(--black);
+
+    display: flex;
+    align-items: start;
+    gap: 20px;
+
+    color: var(--color);
+    cursor: pointer;
+    font-size: 14px;
+
+    transition: color 0.3s ease;
+
+    a {
+      text-decoration: underline;
+      @include hover {
+        text-decoration: none;
+      }
+    }
+
+    &::before {
+      --background: white;
+      --border: white;
+      --url: url("@img/check-primary.svg");
+
+      content: "";
+      display: block;
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 4px;
+      background-color: var(--background);
+      border: 1px solid var(--border);
+
+      transition:
+        border-color 0.3s ease,
+        background-color 0.3s ease;
+    }
+  }
+}

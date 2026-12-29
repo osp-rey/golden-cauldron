@@ -19,6 +19,10 @@
     max-width: 100%;
     margin: 0 auto;
   }
+
+  &._grain {
+    --background: var(--grain);
+  }
 }
 
 .sect-m {
@@ -31,6 +35,13 @@
   }
   @include tablet {
     margin: 50px 0px;
+  }
+
+  &:first-child {
+    margin-top: 30px !important;
+    @include tablet {
+      margin-top: 20px !important;
+    }
   }
 }
 .sect-p {

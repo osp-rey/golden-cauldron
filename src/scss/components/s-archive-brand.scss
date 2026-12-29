@@ -1,0 +1,29 @@
+@use '../base/templates' as *;
+@use '../base/media' as *;
+
+.s-archive-brand {
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    @include laptop-min {
+      gap: 10px;
+      grid-template-columns: repeat(2, 1fr);
+    }
+    @include tablet-min {
+      gap: 5px;
+      grid-template-columns: 1fr;
+    }
+  }
+  &__loadmore-btn {
+    width: 450px;
+    max-width: 100%;
+    margin: 60px auto 0px auto;
+    @include laptop {
+      margin-top: 40px;
+    }
+    @include laptop-min {
+      margin-top: 30px;
+    }
+  }
+}

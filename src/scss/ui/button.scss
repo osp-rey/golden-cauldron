@@ -16,7 +16,7 @@
   --c-border-h: white;
   --c-background-h: white;
 
-  @include flex-between;
+  @include flex-center;
   width: fit-content;
   padding: 12px 60px;
   min-height: 80px;
