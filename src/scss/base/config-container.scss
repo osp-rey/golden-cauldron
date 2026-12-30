@@ -3,17 +3,17 @@
 
 :root {
   --content-width: 1600px;
-  --offset-width: 15px;
-  --container-width: calc(var(--content-width) + (var(--offset-width) * 2));
+  --offset-width-container: 15px;
+  --container-width: calc(var(--content-width) + (var(--offset-width-container) * 2));
 
   @include tablet {
-    --offset-width: 10px;
+    --offset-width-container: 10px;
   }
 }
 
 .container {
   max-width: var(--container-width);
   width: 100%;
-  padding: 0 var(--offset-width);
+  padding: 0 var(--offset-width-container);
   margin: 0 auto;
 }

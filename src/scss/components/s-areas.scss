@@ -1,0 +1,113 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-areas {
+  @include laptop-min {
+    overflow: hidden;
+  }
+  &__head-content {
+    margin-top: 30px;
+    max-width: 800px;
+  }
+  &__wrap {
+    display: flex;
+    align-items: start;
+    gap: 40px;
+    @include laptop-min {
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+  }
+  &__nav {
+    flex: 0 1 560px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    @include laptop {
+      flex-basis: 440px;
+    }
+    @include laptop-min {
+      flex-direction: row;
+      overflow-x: auto;
+      flex: auto;
+      width: 100%;
+      margin: 0 calc(var(--offset-width-container) * -1);
+      padding: 0 var(--offset-width-container);
+    }
+
+    &::-webkit-scrollbar {
+      width: 0;
+      height: 0;
+    }
+  }
+  &__nav-btn {
+    border-radius: var(--radius);
+    padding: 30px;
+    cursor: pointer;
+    user-select: none;
+    background-color: white;
+
+    transition:
+      color 0.3s ease,
+      background-color 0.3s ease;
+
+    @include laptop-min {
+      padding: 25px;
+      min-width: 240px;
+      width: fit-content;
+      flex-shrink: 0;
+      max-width: 100%;
+    }
+
+    @include hover {
+      color: white;
+      background-color: var(--primary);
+    }
+    &._active {
+      pointer-events: none;
+      color: white;
+      background-color: var(--primary);
+    }
+
+    .item-row {
+      @include flex-between;
+      gap: 10px;
+
+      i {
+        font-size: 12px;
+      }
+    }
+    .item-num {
+      font-size: 16px;
+    }
+    .item-text {
+      font-weight: 400;
+      font-size: 22px;
+      font-family: "DelaGothicOne", sans-serif;
+      margin-top: 20px;
+      @include laptop-min {
+        font-size: 20px;
+      }
+    }
+  }
+  &__main {
+    flex: 1;
+  }
+  &__main-img {
+    display: block;
+    width: 100%;
+    border-radius: var(--radius);
+  }
+  &__main-title {
+    margin-top: 30px;
+    @include tablet {
+      margin-top: 20px;
+    }
+  }
+  &__content {
+    margin-top: 30px;
+    @include tablet {
+      margin-top: 20px;
+    }
+  }
+}

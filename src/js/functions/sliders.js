@@ -193,4 +193,58 @@ export default function sliders() {
       },
     });
   }
+
+  const teamSlider = document.querySelector(".s-team__slider");
+
+  if (teamSlider) {
+    const swiper = new Swiper(teamSlider, {
+      speed: 900,
+      spaceBetween: 15,
+      slidesPerView: "auto",
+      scrollbar: {
+        el: ".s-team .slider-scrollbar",
+        draggable: true,
+      },
+      autoplay: {
+        delay: 5500,
+      },
+      breakpoints: {
+        1200: {
+          spaceBetween: 20,
+          slidesPerView: 4,
+        },
+        1026: {
+          spaceBetween: 20,
+          slidesPerView: 3,
+        },
+      },
+    });
+  }
+
+  const certificatesSlider = document.querySelector(".s-certificates__slider");
+
+  if (certificatesSlider) {
+    const swiper = new Swiper(certificatesSlider, {
+      speed: 900,
+      spaceBetween: 15,
+      slidesPerView: "auto",
+      scrollbar: {
+        el: ".s-certificates .slider-scrollbar",
+        draggable: true,
+      },
+      autoplay: {
+        delay: 5500,
+      },
+      breakpoints: {
+        1200: {
+          spaceBetween: 20,
+          slidesPerView: 4,
+        },
+        1026: {
+          spaceBetween: 20,
+          slidesPerView: 3,
+        },
+      }
+    });
+  }
 }

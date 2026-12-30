@@ -71,6 +71,11 @@
       display: none;
     }
   }
+  &._lap-min {
+    @media (min-width: 1026px) {
+      display: none;
+    }
+  }
 
   .swiper-scrollbar-drag {
     cursor: pointer;
