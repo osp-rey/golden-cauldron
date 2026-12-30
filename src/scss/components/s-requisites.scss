@@ -1,0 +1,76 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-requisites {
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 20px 0px;
+    border-bottom: 1px solid rgba(24, 27, 17, 0.1);
+
+    @include laptop-middle {
+      gap: 30px;
+    }
+    @include laptop-min {
+      padding: 15px 0px;
+      gap: 20px;
+    }
+    @include tablet {
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    @include hover {
+      .item-btn {
+        opacity: 1;
+      }
+    }
+
+    .item-name {
+      flex: 1;
+      @include tablet {
+        flex: none;
+        width: 100%;
+      }
+    }
+    .item-val {
+      font-weight: 400;
+      flex: 1;
+    }
+    .item-btn {
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+
+      color: var(--primary);
+      opacity: 0;
+
+      transition: opacity .3s ease, color .3s ease;
+
+      @include laptop-min {
+        opacity: 1;
+      }
+      @include tablet {
+        justify-content: center;
+        width: 25px;
+        height: 25px;
+
+        span {
+          display: none;
+        }
+      }
+      @include hover {
+        color: var(--black);
+      }
+
+      i {
+        flex-shrink: 0;
+        font-size: 20px;
+        @include tablet {
+          font-size: 25px;
+        }
+      }
+    }
+  }
+}

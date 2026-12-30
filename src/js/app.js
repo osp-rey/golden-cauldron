@@ -2,6 +2,7 @@ import anchorsNav from "./functions/anchorsNav.js";
 import burger from "./functions/burger.js";
 import buttonsNote from "./functions/buttonsNote.js";
 import changeModalTitle from "./functions/changeModalTitle.js";
+import copy from "./functions/copy.js";
 import dropOver from "./functions/dropOver.js";
 import handleSubmitCf7 from "./functions/handleSubmitCf7.js";
 import historyToggle from "./functions/historyToggle.js";
@@ -27,7 +28,8 @@ document.addEventListener("DOMContentLoaded", () => {
   map();
   anchorsNav();
   historyToggle();
-  inputFiles()
+  inputFiles();
+  copy();
 
   // Fancybox.show([{ type: "inline", src: "#modal-feedback" }]);
   Fancybox.bind("[data-fancybox]", {

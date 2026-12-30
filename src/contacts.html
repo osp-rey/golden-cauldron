@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    @@include("components/head.html")
+  </head>
+  <body class="body">
+    @@include("components/header.html") @@include("components/burger.html")
+    @@include("components/modal.html")
+
+    <main>
+      @@include("components/s-contacts-main.html")
+      @@include("components/s-departments.html")
+      @@include("components/s-requisites.html")
+      @@include("components/s-connect.html")
+    </main>
+
+    @@include("components/footer.html")
+
+    <script src="./js/app.js?ver=@@versions.js"></script>
+  </body>
+</html>
