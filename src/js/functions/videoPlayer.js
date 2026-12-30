@@ -5,11 +5,7 @@ export default function videoPlayer() {
     players.forEach((player) => {
       const video = player.querySelector(".video-player-media");
       player.addEventListener("click", () => {
-        console.log("fa")
-        if (player.classList.contains("_play")) {
-          player.classList.remove("_play");
-          video.pause();
-        } else {
+        if (!player.classList.contains("_play")) {
           if (!video.src) video.src = video.dataset.src;
           player.classList.add("_play");
           video.play();
