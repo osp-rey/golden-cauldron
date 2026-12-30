@@ -1,20 +1,170 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-<head>
-  @@include("components/head.html")
-</head>
-<body class="body">
+  <head>
+    @@include("components/head.html")
+  </head>
+  <body class="body">
+    @@include("components/header.html") @@include("components/burger.html")
+    @@include("components/modal.html")
 
-  @@include("components/header.html")
-  @@include("components/burger.html")
-  @@include("components/modal.html")
-  
-  <main>
-    @@include("components/s-bann-production.html")
-  </main>
+    <main>
+      @@include("components/s-bann-production.html")
+      @@include("components/s-production-slider.html")
+      <section class="sect-p _wood s-areas">
+        <div class="container">
+          <div class="sect-head">
+            <h2 class="s-title">Мы производим</h2>
+          </div>
+          <div class="s-areas__wrap tabs">
+            <div class="tabs-nav s-areas__nav">
+              <div data-tab-btn="tab-0" class="s-areas__nav-btn _active">
+                <div class="item-row">
+                  <div class="item-num">01</div>
+                  <i class="icon-arrow-rotate"></i>
+                </div>
+                <div class="item-text">Макаронные изделия</div>
+              </div>
+              <div data-tab-btn="tab-1" class="s-areas__nav-btn">
+                <div class="item-row">
+                  <div class="item-num">02</div>
+                  <i class="icon-arrow-rotate"></i>
+                </div>
+                <div class="item-text">Крупы</div>
+              </div>
+              <div data-tab-btn="tab-2" class="s-areas__nav-btn">
+                <div class="item-row">
+                  <div class="item-num">03</div>
+                  <i class="icon-arrow-rotate"></i>
+                </div>
+                <div class="item-text">Сахар</div>
+              </div>
+              <div data-tab-btn="tab-3" class="s-areas__nav-btn">
+                <div class="item-row">
+                  <div class="item-num">04</div>
+                  <i class="icon-arrow-rotate"></i>
+                </div>
+                <div class="item-text">Вода</div>
+              </div>
+            </div>
+            <div class="s-areas__main tabs-content">
+              <div data-tab="tab-0" class="_active _show">
+                <img
+                  src="@img/areas.jpg"
+                  alt="image"
+                  class="s-areas__main-img"
+                />
+                <h3 class="t-title s-areas__main-title">Макаронные изделия</h3>
+                <div class="content-box s-areas__content">
+                  <p>
+                    Мы имеем две линии производства макаронных изделий. Процесс
+                    изготовления продукции состоит из следующих этапов:
+                  </p>
+                  <ul>
+                    <li>Приготовление теста;</li>
+                    <li>Прессовка;</li>
+                    <li>Формирование макаронных изделий;</li>
+                    <li>Сушка и охлаждение.</li>
+                  </ul>
+                  <p>
+                    В процессе задействован целый ряд высокотехнологичного
+                    оборудования.
+                  </p>
+                </div>
+              </div>
+              <div data-tab="tab-1">
+                <img
+                  src="@img/areas.jpg"
+                  alt="image"
+                  class="s-areas__main-img"
+                />
+                <h3 class="t-title s-areas__main-title">
+                  Собственное производство
+                </h3>
+                <div class="content-box s-areas__content">
+                  <p>
+                    Торговая марка «Золотой Казан» производит бакалею с 2001
+                    года. В линейке марки более 30 наименований популярной
+                    продукции: крупы, макароны, сахарный песок, сахар-рафинад и
+                    кисель. Высокие требования к сырью, технологичное
+                    оборудование и профессионализм сотрудников позволяют
+                    изготавливать качественную продукцию, востребованную и
+                    популярную у покупателей.
+                  </p>
+                  <p>
+                    Бакалея «Золотой Казан» по выгодным ценам представлена в
+                    федеральных гипермаркетах, розничных магазинах, крупно и
+                    мелкооптовых рынках. Продукция “Золотой Казан” неоднократно
+                    получала призы на конкурсах..
+                  </p>
+                </div>
+              </div>
+              <div data-tab="tab-2">
+                <img
+                  src="@img/areas.jpg"
+                  alt="image"
+                  class="s-areas__main-img"
+                />
+                <h3 class="t-title s-areas__main-title">
+                  Собственное производство
+                </h3>
+                <div class="content-box s-areas__content">
+                  <p>
+                    Торговая марка «Золотой Казан» производит бакалею с 2001
+                    года. В линейке марки более 30 наименований популярной
+                    продукции: крупы, макароны, сахарный песок, сахар-рафинад и
+                    кисель. Высокие требования к сырью, технологичное
+                    оборудование и профессионализм сотрудников позволяют
+                    изготавливать качественную продукцию, востребованную и
+                    популярную у покупателей.
+                  </p>
+                  <p>
+                    Бакалея «Золотой Казан» по выгодным ценам представлена в
+                    федеральных гипермаркетах, розничных магазинах, крупно и
+                    мелкооптовых рынках. Продукция “Золотой Казан” неоднократно
+                    получала призы на конкурсах..
+                  </p>
+                </div>
+              </div>
+              <div data-tab="tab-3">
+                <img
+                  src="@img/areas.jpg"
+                  alt="image"
+                  class="s-areas__main-img"
+                />
+                <h3 class="t-title s-areas__main-title">
+                  Собственное производство
+                </h3>
+                <div class="content-box s-areas__content">
+                  <p>
+                    Торговая марка «Золотой Казан» производит бакалею с 2001
+                    года. В линейке марки более 30 наименований популярной
+                    продукции: крупы, макароны, сахарный песок, сахар-рафинад и
+                    кисель. Высокие требования к сырью, технологичное
+                    оборудование и профессионализм сотрудников позволяют
+                    изготавливать качественную продукцию, востребованную и
+                    популярную у покупателей.
+                  </p>
+                  <p>
+                    Бакалея «Золотой Казан» по выгодным ценам представлена в
+                    федеральных гипермаркетах, розничных магазинах, крупно и
+                    мелкооптовых рынках. Продукция “Золотой Казан” неоднократно
+                    получала призы на конкурсах..
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      @@include("components/s-brands.html")
+      @@include("components/s-cooperation.html")
+      @@include("components/s-delivery.html")
+      @@include("components/s-reviews.html")
+      @@include("components/s-contacts.html")
+    </main>
 
-  @@include("components/footer.html")
-  
-  <script src="./js/app.js?ver=@@versions.js"></script>
-</body>
+    @@include("components/footer.html")
+
+    <script src="./js/app.js?ver=@@versions.js"></script>
+  </body>
 </html>

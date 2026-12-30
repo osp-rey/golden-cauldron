@@ -255,7 +255,7 @@ export default function sliders() {
       slidesPerView: "auto",
       spaceBetween: 15,
       autoplay: {
-        delay: 5500
+        delay: 5500,
       },
       scrollbar: {
         el: ".s-offer .slider-scrollbar",
@@ -264,6 +264,28 @@ export default function sliders() {
       breakpoints: {
         1026: {
           slidesPerView: 3,
+          spaceBetween: 20,
+        },
+      },
+    });
+  }
+
+  const productionSlider = document.querySelector(".s-production__slider");
+  if (productionSlider) {
+    const swiper = new Swiper(productionSlider, {
+      speed: 900,
+      slidesPerView: "auto",
+      spaceBetween: 15,
+      autoplay: {
+        delay: 5500
+      },
+      scrollbar: {
+        el: ".s-production .slider-scrollbar",
+        draggable: true,
+      },
+      breakpoints: {
+        1026: {
+          slidesPerView: "auto",
           spaceBetween: 20,
         },
       },
