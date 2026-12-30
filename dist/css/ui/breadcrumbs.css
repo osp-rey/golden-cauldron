@@ -1,0 +1,31 @@
+.breadcrumbs {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.breadcrumbs .aioseo-breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.breadcrumbs a {
+  transition: color 0.3s ease;
+}
+
+.breadcrumbs + .sect-p._wood {
+  padding-top: 0 !important;
+}
+
+@media (any-hover: hover) {
+  .breadcrumbs a:hover {
+    color: var(--primary);
+  }
+}
+
+@media (hover: none) {
+  .breadcrumbs a:active {
+    color: var(--primary);
+  }
+}

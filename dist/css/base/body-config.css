@@ -1,0 +1,36 @@
+.body-hidden {
+  overflow: hidden;
+  touch-action: none;
+}
+
+.body {
+  font-family: "Geologica", sans-serif;
+  font-size: 20px;
+  font-weight: 200;
+  color: var(--color-text);
+  background-color: var(--background);
+}
+
+.body.error404 {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.body.error404 main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+@media (max-width: 1365px) {
+  .body {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 1025px) {
+  .body {
+    font-size: 16px;
+  }
+}

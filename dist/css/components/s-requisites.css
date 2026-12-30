@@ -1,0 +1,94 @@
+.s-requisites__item {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 20px 0px;
+  border-bottom: 1px solid rgba(24, 27, 17, 0.1);
+}
+
+.s-requisites__item .item-name {
+  flex: 1;
+}
+
+.s-requisites__item .item-val {
+  font-weight: 400;
+  flex: 1;
+}
+
+.s-requisites__item .item-btn {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: var(--primary);
+  opacity: 0;
+  transition: opacity 0.3s ease, color 0.3s ease;
+}
+
+.s-requisites__item .item-btn i {
+  flex-shrink: 0;
+  font-size: 20px;
+}
+
+@media (max-width: 1199px) {
+  .s-requisites__item {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 1025px) {
+  .s-requisites__item {
+    padding: 15px 0px;
+    gap: 20px;
+  }
+
+  .s-requisites__item .item-btn {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 767px) {
+  .s-requisites__item {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .s-requisites__item .item-name {
+    flex: none;
+    width: 100%;
+  }
+
+  .s-requisites__item .item-btn {
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+  }
+
+  .s-requisites__item .item-btn span {
+    display: none;
+  }
+
+  .s-requisites__item .item-btn i {
+    font-size: 25px;
+  }
+}
+
+@media (any-hover: hover) {
+  .s-requisites__item:hover .item-btn {
+    opacity: 1;
+  }
+
+  .s-requisites__item .item-btn:hover {
+    color: var(--black);
+  }
+}
+
+@media (hover: none) {
+  .s-requisites__item:active .item-btn {
+    opacity: 1;
+  }
+
+  .s-requisites__item .item-btn:active {
+    color: var(--black);
+  }
+}

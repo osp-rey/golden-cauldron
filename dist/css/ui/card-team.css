@@ -1,0 +1,51 @@
+.card-team {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--black);
+}
+
+.card-team__img {
+  display: block;
+  object-fit: cover;
+  border-radius: var(--radius);
+  aspect-ratio: 1 / 1.17;
+  filter: grayscale(100%);
+  transition: filter 0.3s ease;
+}
+
+.card-team__title {
+  font-family: "DelaGothicOne", sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  margin-top: 20px;
+}
+
+.card-team__text {
+  margin-top: 20px;
+}
+
+@media (max-width: 1199px) {
+  .card-team__title {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .card-team__title {
+    font-size: 18px;
+    margin-top: 15px;
+  }
+}
+
+@media (any-hover: hover) {
+  .card-team__img:hover {
+    filter: grayscale(0%);
+  }
+}
+
+@media (hover: none) {
+  .card-team__img:active {
+    filter: grayscale(0%);
+  }
+}

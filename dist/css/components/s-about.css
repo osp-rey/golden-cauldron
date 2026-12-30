@@ -1,0 +1,183 @@
+.s-about__adv {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.s-about__adv-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 50px;
+  border-radius: var(--radius);
+  flex: 1 1 calc(25% - 20px);
+  padding: 40px;
+  background-color: var(--grain);
+}
+
+.s-about__adv-item:nth-child(even) {
+  background-color: var(--black);
+  color: white;
+}
+
+.s-about__adv-item .item-val {
+  font-family: "DelaGothicOne", sans-serif;
+  font-weight: 400;
+  font-size: 46px;
+  text-transform: uppercase;
+}
+
+.s-about__body {
+  margin-top: 40px;
+}
+
+.s-about__wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 80px;
+}
+
+.s-about__main {
+  flex: 1 1 calc(50% - 20px);
+}
+
+.s-about__text {
+  font-weight: 400;
+  font-size: 26px;
+}
+
+.s-about__btn {
+  margin-top: 50px;
+}
+
+.s-about__content {
+  flex: 1 1 calc(50% - 20px);
+}
+
+.s-about__list {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  font-weight: 400;
+  margin-top: 80px;
+}
+
+.s-about__list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.s-about__list li::before,
+.s-about__list li::after {
+  opacity: 0.2;
+}
+
+.s-about__list li::before {
+  content: "[";
+}
+
+.s-about__list li::after {
+  content: "]";
+}
+
+@media (max-width: 1365px) {
+  .s-about__adv {
+    gap: 15px;
+  }
+
+  .s-about__adv-item {
+    gap: 30px;
+    padding: 30px;
+  }
+
+  .s-about__adv-item .item-val {
+    font-size: 36px;
+  }
+
+  .s-about__wrap {
+    margin-top: 50px;
+  }
+
+  .s-about__btn {
+    margin-top: 30px;
+  }
+
+  .s-about__list {
+    margin-top: 50px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .s-about__adv {
+    gap: 10px;
+  }
+
+  .s-about__adv-item .item-val {
+    font-size: 32px;
+  }
+
+  .s-about__body {
+    margin-top: 30px;
+  }
+
+  .s-about__text {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 1025px) {
+  .s-about__adv-item {
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .s-about__adv-item .item-val {
+    font-size: 28px;
+  }
+
+  .s-about__wrap {
+    margin-top: 30px;
+  }
+
+  .s-about__main {
+    flex-basis: 100%;
+  }
+
+  .s-about__btn {
+    margin-top: 20px;
+  }
+
+  .s-about__content {
+    flex-basis: 100%;
+  }
+
+  .s-about__list {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 767px) {
+  .s-about__adv {
+    gap: 5px;
+  }
+
+  .s-about__adv-item {
+    gap: 10px;
+    flex-basis: calc(50% - 20px);
+  }
+
+  .s-about__adv-item .item-val {
+    font-size: 24px;
+  }
+
+  .s-about__body {
+    margin-top: 20px;
+  }
+
+  .s-about__text {
+    font-size: 20px;
+  }
+}

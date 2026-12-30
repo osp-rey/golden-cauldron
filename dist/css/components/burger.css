@@ -1,0 +1,164 @@
+.burger {
+  position: fixed;
+  background-color: var(--wild);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  height: 100%;
+  max-height: calc(100svh - 70px);
+  left: 0;
+  right: 0;
+  padding: 25px 10px;
+  z-index: 120;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: opacity 0.4s ease, visibility 0.4s ease, transform 0.4s ease;
+}
+
+.burger._open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.burger__tab-prev {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  width: fit-content;
+  font-weight: 400;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.burger__tab-prev i {
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.burger__tab {
+  opacity: 0;
+  transform: translateY(20px);
+  display: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.burger__tab._active {
+  display: block;
+}
+
+.burger__tab._show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.burger__list {
+  font-weight: 400;
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.burger__list li[data-burger-tab-btn] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.burger__list li:not(:last-child) {
+  border-bottom: 1px solid rgba(36, 37, 32, 0.05);
+}
+
+.burger__list li {
+  transition: color 0.3s ease;
+}
+
+.burger__list li a {
+  pointer-events: none;
+}
+
+.burger__list a {
+  display: block;
+  padding: 20px 0px;
+}
+
+.burger__contacts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-top: 25px;
+  margin-top: auto;
+  border-top: 1px solid var(--black);
+}
+
+.burger__contacts .social {
+  margin-top: 20px;
+}
+
+.burger__tel {
+  font-weight: 400;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.burger__mail {
+  transition: color 0.3s ease;
+}
+
+.burger__products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+@media (min-width: 1026px) {
+  .burger {
+    display: none !important;
+  }
+}
+
+@media (max-width: 575px) {
+  .burger__products-grid {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+}
+
+@media (any-hover: hover) {
+  .burger__tab-prev:hover {
+    color: var(--primary);
+  }
+
+  .burger__list li:hover {
+    color: var(--primary);
+  }
+
+  .burger__tel:hover {
+    color: var(--primary);
+  }
+
+  .burger__mail:hover {
+    color: var(--primary);
+  }
+}
+
+@media (hover: none) {
+  .burger__tab-prev:active {
+    color: var(--primary);
+  }
+
+  .burger__list li:active {
+    color: var(--primary);
+  }
+
+  .burger__tel:active {
+    color: var(--primary);
+  }
+
+  .burger__mail:active {
+    color: var(--primary);
+  }
+}

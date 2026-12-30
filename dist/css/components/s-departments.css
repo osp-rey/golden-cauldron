@@ -1,0 +1,97 @@
+.s-departments__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px;
+}
+
+.s-departments__item {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--black);
+}
+
+.s-departments__item .item-name {
+  font-family: "DelaGothicOne", sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+}
+
+.s-departments__item .item-text {
+  font-weight: 400;
+  font-size: 22px;
+}
+
+.s-departments__item .item-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.s-departments__item .item-list a {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  gap: 20px;
+  transition: color 0.3s ease;
+}
+
+.s-departments__item .item-list a i {
+  flex-shrink: 0;
+  color: var(--primary);
+  font-size: 18px;
+}
+
+@media (max-width: 1365px) {
+  .s-departments__grid {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .s-departments__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 1025px) {
+  .s-departments__grid {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 767px) {
+  .s-departments__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .s-departments__item {
+    gap: 15px;
+    padding-bottom: 20px;
+  }
+
+  .s-departments__item .item-name {
+    font-size: 20px;
+  }
+
+  .s-departments__item .item-text {
+    font-size: 20px;
+  }
+
+  .s-departments__item .item-list {
+    gap: 8px;
+  }
+}
+
+@media (any-hover: hover) {
+  .s-departments__item .item-list a:hover {
+    color: var(--primary);
+  }
+}
+
+@media (hover: none) {
+  .s-departments__item .item-list a:active {
+    color: var(--primary);
+  }
+}

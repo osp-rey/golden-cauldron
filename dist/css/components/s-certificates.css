@@ -1,0 +1,50 @@
+.s-certificates__slide {
+  border-radius: 20px;
+  aspect-ratio: 1 / 1.4;
+  overflow: hidden;
+}
+
+.s-certificates__slide img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+  display: block;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.3s linear;
+}
+
+@media (max-width: 1025px) {
+  .s-certificates {
+    overflow: hidden;
+  }
+
+  .s-certificates__slider {
+    overflow: visible !important;
+  }
+
+  .s-certificates__slide {
+    border-radius: 16px;
+    width: 385px !important;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .s-certificates__slide {
+    width: 320px !important;
+  }
+}
+
+@media (any-hover: hover) {
+  .s-certificates__slide:hover img {
+    transform: scale(1.08);
+  }
+}
+
+@media (hover: none) {
+  .s-certificates__slide:active img {
+    transform: scale(1.08);
+  }
+}

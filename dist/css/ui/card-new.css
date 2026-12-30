@@ -1,0 +1,77 @@
+.card-new {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius);
+  background-color: var(--grain);
+  overflow: hidden;
+  padding: 40px;
+  z-index: 1;
+}
+
+.card-new._big {
+  display: flex;
+  justify-content: flex-end;
+  align-items: start;
+  flex-direction: column-reverse;
+  color: white;
+}
+
+.card-new._big .card-new__title {
+  margin: 10px 0px 0px 0px;
+}
+
+.card-new._big::before {
+  position: absolute;
+  content: "";
+  background: linear-gradient(0deg, rgba(36, 37, 32, 0.7) 0%, rgba(36, 37, 32, 0) 100%);
+  background-color: transparent;
+  inset: 0;
+  z-index: -1;
+}
+
+.card-new__img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+.card-new__title {
+  font-weight: 400;
+  font-size: 22px;
+  font-family: "DelaGothicOne", sans-serif;
+  margin-bottom: 10px;
+}
+
+.card-new__date {
+  margin-top: auto;
+  font-size: 16px;
+}
+
+@media (max-width: 1025px) {
+  .card-new {
+    padding: 30px;
+  }
+
+  .card-new__title {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .card-new {
+    padding: 25px;
+  }
+
+  .card-new__title {
+    font-size: 18px;
+  }
+
+  .card-new__date {
+    font-size: 14px;
+  }
+}

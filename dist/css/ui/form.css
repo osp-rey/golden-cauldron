@@ -1,0 +1,304 @@
+.form-control {
+  width: 100%;
+}
+
+.input {
+  --background: white;
+  --border: white;
+  --color: var(--black);
+  --background-h: white;
+  --border-h: var(--black);
+  --color-h: var(--black);
+  background-color: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  outline: none;
+  padding: 20px 30px;
+  width: 100%;
+  color: var(--color);
+  font-weight: 200;
+  font-size: 18px;
+  transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.input:focus {
+  background-color: var(--background-h);
+  border-color: var(--border-h);
+  color: var(--color-h);
+}
+
+.input::placeholder {
+  color: inherit;
+  opacity: 0.7;
+}
+
+.input.wpcf7-not-valid {
+  --border: var(--error-color);
+  --color: var(--error-color);
+  --border-h: var(--error-color);
+  --color-h: var(--error-color);
+}
+
+.input-file {
+  display: block;
+  width: 100%;
+}
+
+.input-file .wpcf7-form-control-wrap {
+  display: none;
+}
+
+.input-file-btn {
+  --background: white;
+  --border: white;
+  --color: var(--black);
+  --background-h: white;
+  --border-h: var(--black);
+  --color-h: var(--black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background-color: var(--background);
+  cursor: pointer;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px 30px;
+  width: 100%;
+  color: var(--color);
+  font-weight: 200;
+  font-size: 18px;
+  transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.input-file-btn:focus {
+  background-color: var(--background-h);
+  border-color: var(--border-h);
+  color: var(--color-h);
+}
+
+.input-file-btn::placeholder {
+  color: inherit;
+  opacity: 0.7;
+}
+
+.input-file-btn i {
+  font-size: 22px;
+  flex-shrink: 0;
+  color: var(--primary);
+}
+
+.check-wrap {
+  position: relative;
+}
+
+.check-wrap .wpcf7-not-valid .wpcf7-list-item-label {
+  --color: var(--error-color);
+}
+
+.check-wrap .wpcf7-not-valid .wpcf7-list-item-label::before {
+  --border: var(--error-color);
+}
+
+.check-wrap input[type=checkbox] {
+  position: absolute;
+  opacity: 0;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.check-wrap input[type=checkbox]:checked + .wpcf7-list-item-label::before {
+  background: var(--url) center / 14px auto no-repeat;
+  background-color: var(--background);
+}
+
+.check-wrap .wpcf7-list-item {
+  margin: 0;
+}
+
+.check-wrap .wpcf7-list-item-label {
+  --color: var(--black);
+  display: flex;
+  align-items: start;
+  gap: 20px;
+  color: var(--color);
+  cursor: pointer;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.check-wrap .wpcf7-list-item-label a {
+  text-decoration: underline;
+}
+
+.check-wrap .wpcf7-list-item-label::before {
+  --background: white;
+  --border: white;
+  --url: url("../img/check-primary.svg");
+  content: "";
+  display: block;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  background-color: var(--background);
+  border: 1px solid var(--border);
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.form-change {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 20px 30px;
+  border-radius: 20px;
+  background-color: var(--stark);
+}
+
+.form-change__item {
+  display: grid;
+  align-items: start;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  font-size: 18px;
+}
+
+.form-change .wpcf7-form-control {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  row-gap: 15px;
+}
+
+.form-change input[type=radio] {
+  display: none;
+}
+
+.form-change input[type=radio]:checked + .wpcf7-list-item-label::before {
+  border-color: var(--border-a);
+  background-color: var(--background-a);
+}
+
+.form-change input[type=radio]:checked + .wpcf7-list-item-label::after {
+  opacity: 1;
+}
+
+.form-change .wpcf7-list-item-label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.form-change .wpcf7-list-item-label::before {
+  --border: white;
+  --background: white;
+  --border-a: var(--primary);
+  --background-a: white;
+  content: "";
+  width: 24px;
+  height: 24px;
+  background-color: var(--background);
+  border-radius: 50%;
+  flex-shrink: 0;
+  border: 2px solid var(--border);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.form-change .wpcf7-list-item-label::after {
+  --background: var(--primary);
+  position: absolute;
+  content: "";
+  top: 50%;
+  left: 6px;
+  transform: translateY(-50%);
+  background-color: var(--background);
+  border-radius: 50%;
+  width: 12px;
+  height: 12px;
+  opacity: 0;
+  z-index: 1;
+  transition: opacity 0.3s ease;
+}
+
+@media (max-width: 1199px) {
+  .form-change__item {
+    font-size: 16px;
+  }
+
+  .form-change .wpcf7-form-control {
+    gap: 20px;
+    row-gap: 12px;
+  }
+
+  .form-change .wpcf7-list-item-label {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 1025px) {
+  .input {
+    font-size: 16px;
+    padding: 18px 26px;
+  }
+
+  .input-file-btn {
+    font-size: 16px;
+    padding: 18px 26px;
+  }
+
+  .form-change {
+    border-radius: 16px;
+  }
+}
+
+@media (max-width: 767px) {
+  .form-change {
+    padding: 15px 20px;
+  }
+}
+
+@media (max-width: 575px) {
+  .form-change__item {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (any-hover: hover) {
+  .input:hover {
+    background-color: var(--background-h);
+    border-color: var(--border-h);
+    color: var(--color-h);
+  }
+
+  .input-file-btn:hover {
+    background-color: var(--background-h);
+    border-color: var(--border-h);
+    color: var(--color-h);
+  }
+
+  .check-wrap .wpcf7-list-item-label a:hover {
+    text-decoration: none;
+  }
+}
+
+@media (hover: none) {
+  .input:active {
+    background-color: var(--background-h);
+    border-color: var(--border-h);
+    color: var(--color-h);
+  }
+
+  .input-file-btn:active {
+    background-color: var(--background-h);
+    border-color: var(--border-h);
+    color: var(--color-h);
+  }
+
+  .check-wrap .wpcf7-list-item-label a:active {
+    text-decoration: none;
+  }
+}

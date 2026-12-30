@@ -1,0 +1,137 @@
+.btn-s {
+  --border: var(--primary);
+  --background: var(--primary);
+  --color: white;
+  --background-h: var(--primary-h);
+  --border-h: var(--primary-h);
+  --color-h: white;
+  --c-color: var(--primary);
+  --c-border: white;
+  --c-background: white;
+  --c-color-h: var(--primary);
+  --c-border-h: white;
+  --c-background-h: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  padding: 12px 60px;
+  min-height: 80px;
+  border-radius: 100px;
+  cursor: pointer;
+  outline: none;
+  border: 1px solid var(--border);
+  background-color: var(--background);
+  gap: 25px;
+  color: var(--color);
+  user-select: none;
+  font-weight: 400;
+  font-size: 20px;
+  transition: border-color 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-s._outline {
+  --border: var(--black);
+  --background: transparent;
+  --color: var(--black);
+  --background-h: var(--black);
+  --border-h: var(--black);
+  --color-h: white;
+  --c-color: white;
+  --c-border: var(--primary);
+  --c-background: var(--primary);
+  --c-color-h: var(--primary);
+  --c-border-h: white;
+  --c-background-h: white;
+}
+
+.btn-s._circle {
+  padding-right: 12px;
+}
+
+.btn-s .item-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border: 1px solid var(--c-border);
+  background-color: var(--c-background);
+  color: var(--c-color);
+  font-size: 14px;
+  border-radius: 50%;
+}
+
+.btn-s .item-circle {
+  transition: border-color 0.3s ease, background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+@media (max-width: 1365px) {
+  .btn-s {
+    min-height: 68px;
+    padding: 10px 35px;
+    font-size: 18px;
+  }
+
+  .btn-s._circle {
+    padding-right: 10px;
+  }
+
+  .btn-s .item-circle {
+    width: 46px;
+    height: 46px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 1025px) {
+  .btn-s {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 767px) {
+  .btn-s {
+    min-height: 58px;
+    padding: 6px 25px;
+    gap: 12px;
+  }
+
+  .btn-s._circle {
+    padding-right: 6px;
+  }
+
+  .btn-s .item-circle {
+    font-size: 10px;
+  }
+}
+
+@media (any-hover: hover) {
+  .btn-s:hover {
+    background-color: var(--background-h);
+    color: var(--color-h);
+    border-color: var(--border-h);
+  }
+
+  .btn-s:hover .item-circle {
+    background-color: var(--c-background-h);
+    color: var(--c-color-h);
+    border-color: var(--c-border-h);
+    transform: rotate(45deg);
+  }
+}
+
+@media (hover: none) {
+  .btn-s:active {
+    background-color: var(--background-h);
+    color: var(--color-h);
+    border-color: var(--border-h);
+  }
+
+  .btn-s:active .item-circle {
+    background-color: var(--c-background-h);
+    color: var(--c-color-h);
+    border-color: var(--c-border-h);
+    transform: rotate(45deg);
+  }
+}

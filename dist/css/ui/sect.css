@@ -1,0 +1,174 @@
+.sect-body {
+  --background: var(--wood);
+  border-radius: var(--radius);
+  background-color: var(--background);
+  padding: 80px 30px;
+}
+
+.sect-body__container {
+  width: 1440px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.sect-body._grain {
+  --background: var(--grain);
+}
+
+.sect-m {
+  margin: 100px 0px;
+}
+
+.sect-m:first-child {
+  margin-top: 30px !important;
+}
+
+.sect-p {
+  padding: 100px 0px;
+}
+
+.sect-p:first-child {
+  padding-top: 30px !important;
+}
+
+.sect-p._wood {
+  background-color: var(--wood);
+}
+
+.sect-p._wood + .sect-p._wood {
+  padding-top: 0 !important;
+}
+
+.sect-head {
+  margin-bottom: 60px;
+}
+
+.sect-head__wrap {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 60px;
+  row-gap: 30px;
+}
+
+.sect-head__wrap._center {
+  align-items: center;
+}
+
+.sect-head__content {
+  margin-top: 30px;
+}
+
+.sect-head__col {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.sect-head__col .btn-s {
+  margin-top: auto;
+}
+
+.sect-head__text {
+  font-weight: 400;
+  font-size: 26px;
+}
+
+@media (max-width: 1365px) {
+  .sect-body {
+    padding: 60px 25px;
+  }
+
+  .sect-m {
+    margin: 80px 0px;
+  }
+
+  .sect-p {
+    padding: 80px 0px;
+  }
+
+  .sect-head {
+    margin-bottom: 45px;
+  }
+
+  .sect-head__wrap {
+    gap: 30px;
+    row-gap: 20px;
+  }
+
+  .sect-head__text {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .sect-head {
+    margin-bottom: 30px;
+  }
+
+  .sect-head__text {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 1025px) {
+  .sect-body {
+    padding: 50px 25px;
+  }
+
+  .sect-m {
+    margin: 65px 0px;
+  }
+
+  .sect-p {
+    padding: 65px 0px;
+  }
+
+  .sect-head._swipe {
+    position: relative;
+    padding-right: 45px;
+  }
+
+  .sect-head._swipe::after {
+    position: absolute;
+    content: "";
+    top: 0;
+    right: 0;
+    width: 32px;
+    height: 44px;
+    background: url("../img/icon-swipe.svg") center / contain no-repeat;
+  }
+
+  .sect-head__wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .sect-head__content {
+    margin-top: 20px;
+  }
+
+  .sect-head__col {
+    gap: 20px;
+  }
+
+  .sect-head__text {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .sect-m {
+    margin: 50px 0px;
+  }
+
+  .sect-m:first-child {
+    margin-top: 20px !important;
+  }
+
+  .sect-p {
+    padding: 50px 0px;
+  }
+
+  .sect-p:first-child {
+    padding-top: 20px !important;
+  }
+}

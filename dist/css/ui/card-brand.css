@@ -1,0 +1,160 @@
+.card-brand-m {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  border-radius: 30px;
+  padding: 30px;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.card-brand-m__logo {
+  display: block;
+  user-select: none;
+  object-fit: contain;
+  object-position: left top;
+  width: 100px;
+  height: 100px;
+}
+
+.card-brand-m__circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: white;
+  color: var(--black);
+  font-size: 12px;
+  transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.card-brand-m__img {
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  width: 280px;
+  bottom: -70px;
+  right: -65px;
+}
+
+.card-brand {
+  --transform-y-h: -310px;
+  position: relative;
+  display: block;
+  z-index: 1;
+  border-radius: var(--radius);
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+}
+
+.card-brand__body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+  transition: transform 0.3s ease;
+}
+
+.card-brand__logo {
+  display: block;
+  margin: 0 auto;
+  width: 250px;
+  height: 205px;
+  object-fit: contain;
+  object-position: center;
+}
+
+.card-brand__img {
+  display: block;
+  margin-top: 60px;
+  max-width: none;
+  width: 130%;
+}
+
+@media (max-width: 1539px) {
+  .card-brand-m__img {
+    width: 240px;
+  }
+}
+
+@media (max-width: 1365px) {
+  .card-brand-m {
+    padding: 25px;
+  }
+
+  .card-brand {
+    --transform-y-h: -205px;
+  }
+
+  .card-brand__logo {
+    width: 165px;
+    height: 135px;
+  }
+
+  .card-brand__img {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 767px) {
+  .card-brand-m {
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    border-radius: 20px;
+  }
+
+  .card-brand-m__logo {
+    width: 80px;
+  }
+
+  .card-brand-m__circle {
+    width: 46px;
+    height: 46px;
+    font-size: 10px;
+  }
+
+  .card-brand-m__img {
+    width: 280px;
+    right: -80px;
+    top: 50%;
+    transform: translateY(-50%);
+    bottom: auto;
+  }
+
+  .card-brand {
+    --transform-y-h: -175px;
+  }
+
+  .card-brand__logo {
+    width: 120px;
+    height: 100px;
+  }
+}
+
+@media (any-hover: hover) {
+  .card-brand-m__circle:hover {
+    color: white;
+    background-color: var(--black);
+    transform: rotate(45deg);
+  }
+
+  .card-brand:hover .card-brand__body {
+    transform: translateY(var(--transform-y-h));
+  }
+}
+
+@media (hover: none) {
+  .card-brand-m__circle:active {
+    color: white;
+    background-color: var(--black);
+    transform: rotate(45deg);
+  }
+
+  .card-brand:active .card-brand__body {
+    transform: translateY(var(--transform-y-h));
+  }
+}

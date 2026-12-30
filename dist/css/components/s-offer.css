@@ -1,0 +1,37 @@
+.s-offer__slide {
+  box-sizing: border-box;
+}
+
+.s-offer__slide-img {
+  display: block;
+  border-radius: var(--radius);
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  width: 100%;
+}
+
+.s-offer__slide-title {
+  margin-top: 20px;
+}
+
+@media (max-width: 1025px) {
+  .s-offer {
+    overflow: hidden;
+  }
+
+  .s-offer__slider {
+    overflow: visible !important;
+  }
+
+  .s-offer__slide {
+    width: 380px !important;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .s-offer__slide {
+    width: 320px !important;
+  }
+}

@@ -1,0 +1,132 @@
+.s-process__wrap {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.s-process__main {
+  flex: 0 1 780px;
+}
+
+.s-process__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.s-process__item {
+  display: flex;
+  align-items: start;
+  gap: 20px;
+  line-height: 150%;
+}
+
+.s-process__item .item-num {
+  font-weight: 400;
+  font-size: 46px;
+  text-transform: uppercase;
+  font-family: "DelaGothicOne", sans-serif;
+  text-align: right;
+  color: var(--primary);
+  min-width: 50px;
+  flex-shrink: 0;
+}
+
+.s-process__item .item-name {
+  font-weight: 700;
+}
+
+.s-process__item .item-text {
+  margin-top: 10px;
+}
+
+.s-process__btn {
+  margin-top: 80px;
+}
+
+.s-process__img {
+  display: block;
+  object-fit: cover;
+  border-radius: 20px;
+  width: 580px;
+  aspect-ratio: 1 / 0.85;
+}
+
+@media (max-width: 1539px) {
+  .s-process__item .item-num {
+    font-size: 42px;
+  }
+
+  .s-process__btn {
+    margin-top: 60px;
+  }
+
+  .s-process__img {
+    width: 500px;
+  }
+}
+
+@media (max-width: 1365px) {
+  .s-process__item .item-num {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .s-process__wrap {
+    flex-wrap: wrap;
+  }
+
+  .s-process__main {
+    flex: auto;
+    width: 100%;
+  }
+
+  .s-process__grid {
+    gap: 25px;
+  }
+
+  .s-process__item .item-num {
+    font-size: 32px;
+  }
+
+  .s-process__btn {
+    margin-top: 45px;
+  }
+
+  .s-process__img {
+    width: 580px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 1025px) {
+  .s-process__grid {
+    gap: 20px;
+  }
+
+  .s-process__item {
+    gap: 15px;
+  }
+
+  .s-process__item .item-num {
+    font-size: 26px;
+    min-width: 40px;
+  }
+
+  .s-process__btn {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 767px) {
+  .s-process__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .s-process__item .item-num {
+    font-size: 24px;
+    min-width: 35px;
+  }
+}

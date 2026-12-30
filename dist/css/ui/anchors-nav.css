@@ -1,0 +1,51 @@
+.anchors-wrap {
+  position: sticky;
+  overflow: hidden;
+  z-index: 90;
+  background-color: white;
+  padding: 10px 0px;
+}
+
+.anchors-nav {
+  overflow: visible !important;
+  background-color: white;
+}
+
+.anchors-nav-btn {
+  width: fit-content !important;
+  box-sizing: border-box;
+  border: 1px solid var(--black);
+  border-radius: 10px;
+  padding: 20px 25px;
+  font-weight: 400;
+  text-transform: uppercase;
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.anchors-nav-btn._active {
+  pointer-events: none;
+  background-color: var(--black);
+  color: white;
+}
+
+@media (max-width: 1025px) {
+  .anchors-nav-btn {
+    padding: 16px 20px;
+  }
+}
+
+@media (any-hover: hover) {
+  .anchors-nav-btn:hover {
+    background-color: var(--black);
+    color: white;
+  }
+}
+
+@media (hover: none) {
+  .anchors-nav-btn:active {
+    background-color: var(--black);
+    color: white;
+  }
+}

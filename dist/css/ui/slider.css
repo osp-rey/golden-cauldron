@@ -1,0 +1,83 @@
+.slider-pagination-progress {
+  display: flex;
+  gap: 20px;
+}
+
+.slider-pagination-progress .slider-pagination-item {
+  --background: rgba(36, 37, 32, 0.05);
+  --background-a: var(--black);
+  position: relative;
+  flex: 1;
+  border-radius: 10px;
+  height: 4px;
+  cursor: pointer;
+  background-color: var(--background);
+}
+
+.slider-pagination-progress .slider-pagination-item._progress::before {
+  right: 0;
+}
+
+.slider-pagination-progress .slider-pagination-item._off-progress::before {
+  transition: none !important;
+  right: 100%;
+}
+
+.slider-pagination-progress .slider-pagination-item._off-progress-transition::before {
+  transition: none !important;
+}
+
+.slider-pagination-progress .slider-pagination-item::before {
+  position: absolute;
+  content: "";
+  left: 0;
+  top: 0;
+  bottom: 0;
+  border-radius: 10px;
+  right: 100%;
+  background-color: var(--background-a);
+  transition: right 5.5s linear;
+}
+
+.slider-scrollbar {
+  --background: var(--wood);
+  --color: var(--black);
+  background-color: var(--background);
+  border-radius: 10px;
+  margin-top: 30px;
+  height: 6px;
+}
+
+.slider-scrollbar .swiper-scrollbar-drag {
+  cursor: pointer;
+  background-color: var(--color);
+  border-radius: 10px;
+}
+
+@media (min-width: 1026px) {
+  .slider-scrollbar._lap-min {
+    display: none;
+  }
+}
+
+@media (min-width: 1200px) {
+  .slider-scrollbar._lap-middle {
+    display: none;
+  }
+}
+
+@media (max-width: 1365px) {
+  .slider-pagination-progress {
+    gap: 10px;
+  }
+}
+
+@media (max-width: 767px) {
+  .slider-pagination-progress {
+    gap: 5px;
+  }
+
+  .slider-scrollbar {
+    margin-top: 20px;
+  }
+}

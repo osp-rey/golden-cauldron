@@ -1,0 +1,38 @@
+.s-brands__slider .swiper-slide {
+  box-sizing: border-box;
+}
+
+.s-brands__btn-more {
+  margin: 60px auto 0px auto;
+}
+
+@media (max-width: 1365px) {
+  .s-brands__btn-more {
+    margin-top: 40px;
+  }
+}
+
+@media (max-width: 1025px) {
+  .s-brands {
+    overflow: hidden;
+  }
+
+  .s-brands__slider {
+    overflow: visible !important;
+  }
+
+  .s-brands__slider .swiper-slide {
+    width: 380px !important;
+    max-width: 100%;
+  }
+
+  .s-brands__btn-more {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 767px) {
+  .s-brands__slider .swiper-slide {
+    width: 340px !important;
+  }
+}

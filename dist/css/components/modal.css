@@ -1,0 +1,46 @@
+.fancybox__backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal {
+  width: 640px;
+  border-radius: var(--radius);
+  padding: 30px;
+  max-width: 100%;
+  display: none;
+  background-color: var(--wood);
+  cursor: auto;
+}
+
+.modal__head {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.modal__content {
+  margin-top: 20px;
+}
+
+.modal__form .form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+
+.modal__form .check-wrap {
+  margin: 15px 0px;
+}
+
+.modal__form .btn-s {
+  width: 100%;
+}
+
+@media (max-width: 767px) {
+  .modal__form .form-grid {
+    gap: 10px;
+  }
+
+  .modal__form .check-wrap {
+    margin: 10px 0px;
+  }
+}

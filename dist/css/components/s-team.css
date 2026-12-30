@@ -1,0 +1,28 @@
+.s-team__slider .swiper-slide {
+  box-sizing: border-box;
+  height: auto !important;
+}
+
+.s-team__slider .swiper-slide .card-team {
+  height: 100%;
+}
+
+@media (max-width: 1025px) {
+  .s-team {
+    overflow: hidden;
+  }
+
+  .s-team__slider {
+    overflow: visible !important;
+  }
+
+  .s-team__slider .swiper-slide {
+    width: 385px !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .s-team__slider .swiper-slide {
+    width: 330px !important;
+  }
+}
