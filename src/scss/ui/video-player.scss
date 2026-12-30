@@ -37,7 +37,7 @@
   transition:
     opacity 0.3s ease,
     visibility 0.3s ease;
-  z-index: -1;
+  z-index: -2;
 }
 .video-player-media {
   position: absolute;
@@ -50,7 +50,7 @@
 
   opacity: 0;
   visibility: hidden;
-  z-index: -1;
+  z-index: -2;
 
   transition:
     opacity 0.3s ease,

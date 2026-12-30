@@ -1,0 +1,75 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-single {
+  &__video {
+    aspect-ratio: 1/0.44;
+    min-height: 400px;
+
+    &._play {
+      .s-single__title-wrap {
+        opacity: 0;
+        visibility: hidden;
+      }
+    }
+
+    &::before {
+      position: absolute;
+      content: "";
+      inset: 0;
+      background: rgba(36, 37, 32, 0.25);
+      z-index: -1;
+    }
+  }
+  &__title-wrap {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    transition:
+      opacity 0.3s ease,
+      visibility 0.3s ease;
+  }
+  &__title {
+    position: relative;
+    width: 100%;
+    padding: 40px 20px;
+    text-align: center;
+    color: white;
+    z-index: 1;
+    &::before {
+      position: absolute;
+      content: "";
+      inset: 0;
+      background: linear-gradient(
+        0deg,
+        rgba(36, 37, 32, 0.7) 0%,
+        rgba(36, 37, 32, 0) 100%
+      );
+      z-index: -1;
+    }
+  }
+  &__main {
+    margin: 60px auto 0px auto;
+    width: 1000px;
+    max-width: 100%;
+
+    @include laptop-middle {
+      margin-top: 45px;
+    }
+    @include laptop-min {
+      margin-top: 40px;
+    }
+  }
+  &__date {
+    font-size: 16px;
+    margin-top: 30px;
+    @include laptop-min {
+      margin-top: 20px;
+    }
+    @include tablet {
+      font-size: 14px;
+    }
+  }
+}
