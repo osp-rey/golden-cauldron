@@ -21,6 +21,14 @@
     border-radius: 20px;
   }
 
+  @include hover {
+    .card-brand-m__circle {
+      color: white;
+      background-color: var(--black);
+      transform: rotate(45deg);
+    }
+  }
+
   &__logo {
     display: block;
     user-select: none;
@@ -52,11 +60,6 @@
       width: 46px;
       height: 46px;
       font-size: 10px;
-    }
-    @include hover {
-      color: white;
-      background-color: var(--black);
-      transform: rotate(45deg);
     }
   }
   &__img {

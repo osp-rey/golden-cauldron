@@ -999,7 +999,7 @@ img {
   display: block;
   opacity: 0;
   visibility: hidden;
-  z-index: -2;
+  z-index: 1;
   transition: opacity 0.3s ease, visibility 0.3s ease;
 }
 
@@ -4989,7 +4989,7 @@ img {
     border-color: var(--border-h);
   }
 
-  .card-brand-m__circle:hover {
+  .card-brand-m:hover .card-brand-m__circle {
     color: white;
     background-color: var(--black);
     transform: rotate(45deg);
@@ -5150,7 +5150,7 @@ img {
     border-color: var(--border-h);
   }
 
-  .card-brand-m__circle:active {
+  .card-brand-m:active .card-brand-m__circle {
     color: white;
     background-color: var(--black);
     transform: rotate(45deg);

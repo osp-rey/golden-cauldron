@@ -136,7 +136,7 @@
 }
 
 @media (any-hover: hover) {
-  .card-brand-m__circle:hover {
+  .card-brand-m:hover .card-brand-m__circle {
     color: white;
     background-color: var(--black);
     transform: rotate(45deg);
@@ -148,7 +148,7 @@
 }
 
 @media (hover: none) {
-  .card-brand-m__circle:active {
+  .card-brand-m:active .card-brand-m__circle {
     color: white;
     background-color: var(--black);
     transform: rotate(45deg);
