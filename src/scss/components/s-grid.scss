@@ -1,0 +1,43 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-grid {
+  &__wrap {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+    @include laptop-middle {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    @include tablet {
+      gap: 10px;
+    }
+    @include tablet-min {
+      grid-template-columns: 1fr;
+    }
+  }
+  &__item {
+    padding: 40px;
+    border-radius: var(--radius);
+    background-color: var(--grain);
+    @include laptop-min {
+      padding: 25px;
+    }
+
+    &:nth-child(even) {
+      background-color: var(--black);
+      color: white;
+    }
+
+    .item-name {
+      font-weight: 400;
+      text-transform: uppercase;
+      font-family: "DelaGothicOne", sans-serif;
+    }
+    .item-content {
+      margin: 20px 0px 0px 0px;
+      line-height: 150%;
+    }
+  }
+}

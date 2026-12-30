@@ -244,7 +244,29 @@ export default function sliders() {
           spaceBetween: 20,
           slidesPerView: 3,
         },
-      }
+      },
+    });
+  }
+
+  const offerSlider = document.querySelector(".s-offer__slider");
+  if (offerSlider) {
+    const swiper = new Swiper(offerSlider, {
+      speed: 900,
+      slidesPerView: "auto",
+      spaceBetween: 15,
+      autoplay: {
+        delay: 5500
+      },
+      scrollbar: {
+        el: ".s-offer .slider-scrollbar",
+        draggable: true,
+      },
+      breakpoints: {
+        1026: {
+          slidesPerView: 3,
+          spaceBetween: 20,
+        },
+      },
     });
   }
 }

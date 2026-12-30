@@ -5,6 +5,7 @@ import changeModalTitle from "./functions/changeModalTitle.js";
 import dropOver from "./functions/dropOver.js";
 import handleSubmitCf7 from "./functions/handleSubmitCf7.js";
 import historyToggle from "./functions/historyToggle.js";
+import inputFiles from "./functions/inputFiles.js";
 import inputmask from "./functions/inputmask.js";
 import map from "./functions/maps.js";
 import sliders from "./functions/sliders.js";
@@ -26,6 +27,7 @@ document.addEventListener("DOMContentLoaded", () => {
   map();
   anchorsNav();
   historyToggle();
+  inputFiles()
 
   // Fancybox.show([{ type: "inline", src: "#modal-feedback" }]);
   Fancybox.bind("[data-fancybox]", {
