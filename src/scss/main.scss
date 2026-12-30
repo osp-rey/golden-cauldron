@@ -27,6 +27,7 @@
 @use "./ui/card-product";
 @use "./ui/text";
 @use "./ui/card-team";
+@use "./ui/sect-nav";
 
 @use "./components/header";
 @use "./components/burger";
@@ -57,5 +58,6 @@
 @use "./components/s-offer";
 @use "./components/s-partnership";
 @use "./components/s-delivery";
+@use "./components/s-archive-news";
 
 @use "./components/footer";

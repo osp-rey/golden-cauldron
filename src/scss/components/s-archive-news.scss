@@ -1,0 +1,60 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-archive-news {
+  @include laptop-min {
+    overflow: hidden;
+  }
+  .sect-head {
+    .sect-nav {
+      margin-left: auto;
+      width: fit-content;
+    }
+  }
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    @include laptop-middle {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+    @include tablet {
+      gap: 10px;
+    }
+
+    &._big {
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+
+    .card-new {
+      background-color: var(--wood);
+      @include tablet-min {
+        grid-column: 2 span;
+      }
+      &._big {
+        min-height: 350px;
+        grid-column: 2 span;
+        grid-row: 2 span;
+        @include tablet-min {
+          min-height: 300px;
+        }
+      }
+    }
+  }
+  &__loadmore-btn {
+    width: 450px;
+    max-width: 100%;
+    margin: 60px auto 0px auto;
+    @include laptop-middle {
+      margin-top: 45px;
+    }
+    @include laptop-min {
+      margin-top: 30px;
+    }
+    @include tablet-min {
+      width: 100%;
+    }
+  }
+}
